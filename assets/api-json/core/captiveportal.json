@@ -1,0 +1,1832 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "captiveportal.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Captiveportal",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AccessController.php)",
+      "controllerFile": "AccessController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/captiveportal.rst:captiveportal:access:api:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "access",
+          "command": "api",
+          "pathTemplate": "/api/captiveportal/access/api",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "access",
+            "api"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "access"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccessController.php",
+            "tableTitleRaw": "Resources (AccessController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"access\",\"api\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:access:logoff:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "access",
+          "command": "logoff",
+          "pathTemplate": "/api/captiveportal/access/logoff/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "access",
+            "logoff"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "access"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccessController.php",
+            "tableTitleRaw": "Resources (AccessController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"access\",\"logoff\",\"$zoneid=0\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:access:logon:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "access",
+          "command": "logon",
+          "pathTemplate": "/api/captiveportal/access/logon/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "access",
+            "logon"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "access"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccessController.php",
+            "tableTitleRaw": "Resources (AccessController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"access\",\"logon\",\"$zoneid=0\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:access:status:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "access",
+          "command": "status",
+          "pathTemplate": "/api/captiveportal/access/status/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "access",
+            "status"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "access"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccessController.php",
+            "tableTitleRaw": "Resources (AccessController.php)",
+            "rowRaw": "\"``GET,POST``\",\"captiveportal\",\"access\",\"status\",\"$zoneid=0\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:del_template:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "del_template",
+          "pathTemplate": "/api/captiveportal/service/del_template/{uuid}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "del_template"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"del_template\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:get_template:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "get_template",
+          "pathTemplate": "/api/captiveportal/service/get_template/{fileid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "get_template"
+          ],
+          "pathParams": [
+            {
+              "name": "fileid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$fileid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"service\",\"get_template\",\"$fileid=null\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/captiveportal/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/captiveportal/service/restart",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:save_template:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "save_template",
+          "pathTemplate": "/api/captiveportal/service/save_template",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "save_template"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"save_template\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:search_templates:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "search_templates",
+          "pathTemplate": "/api/captiveportal/service/search_templates",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "search_templates"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"service\",\"search_templates\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/captiveportal/service/start",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/captiveportal/service/status",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/captiveportal/service/stop",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SessionController.php)",
+      "controllerFile": "SessionController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/captiveportal.rst:captiveportal:session:connect:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "session",
+          "command": "connect",
+          "pathTemplate": "/api/captiveportal/session/connect/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "session",
+            "connect"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "session"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionController.php",
+            "tableTitleRaw": "Resources (SessionController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"session\",\"connect\",\"$zoneid=0\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:session:disconnect:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "session",
+          "command": "disconnect",
+          "pathTemplate": "/api/captiveportal/session/disconnect/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "session",
+            "disconnect"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=''",
+              "defaultValue": "''",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "session"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionController.php",
+            "tableTitleRaw": "Resources (SessionController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"session\",\"disconnect\",\"$zoneid=''\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:session:list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "session",
+          "command": "list",
+          "pathTemplate": "/api/captiveportal/session/list/{zoneid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "session",
+            "list"
+          ],
+          "pathParams": [
+            {
+              "name": "zoneid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$zoneid=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "session"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionController.php",
+            "tableTitleRaw": "Resources (SessionController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"session\",\"list\",\"$zoneid=0\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:session:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "session",
+          "command": "search",
+          "pathTemplate": "/api/captiveportal/session/search",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "session",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "session"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionController.php",
+            "tableTitleRaw": "Resources (SessionController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"session\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:session:zones:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "session",
+          "command": "zones",
+          "pathTemplate": "/api/captiveportal/session/zones",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "session",
+            "zones"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "session"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionController.php",
+            "tableTitleRaw": "Resources (SessionController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"session\",\"zones\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `CaptivePortal.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/CaptivePortal/CaptivePortal.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:add_zone:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "add_zone",
+          "pathTemplate": "/api/captiveportal/settings/add_zone",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "add_zone"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"settings\",\"add_zone\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:del_zone:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "del_zone",
+          "pathTemplate": "/api/captiveportal/settings/del_zone/{uuid}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "del_zone"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"settings\",\"del_zone\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/captiveportal/settings/get",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:get_zone:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "get_zone",
+          "pathTemplate": "/api/captiveportal/settings/get_zone/{uuid?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "get_zone"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"settings\",\"get_zone\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:search_zones:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "search_zones",
+          "pathTemplate": "/api/captiveportal/settings/search_zones",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "search_zones"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"captiveportal\",\"settings\",\"search_zones\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/captiveportal/settings/set",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:set_zone:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "set_zone",
+          "pathTemplate": "/api/captiveportal/settings/set_zone/{uuid}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "set_zone"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"settings\",\"set_zone\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:settings:toggle_zone:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "settings",
+          "command": "toggle_zone",
+          "pathTemplate": "/api/captiveportal/settings/toggle_zone/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "settings",
+            "toggle_zone"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"settings\",\"toggle_zone\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (VoucherController.php)",
+      "controllerFile": "VoucherController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:drop_expired_vouchers:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "drop_expired_vouchers",
+          "pathTemplate": "/api/captiveportal/voucher/drop_expired_vouchers/{provider}/{group}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "drop_expired_vouchers"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "group",
+              "location": "path",
+              "required": true,
+              "rawToken": "$group",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"voucher\",\"drop_expired_vouchers\",\"$provider,$group\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:drop_voucher_group:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "drop_voucher_group",
+          "pathTemplate": "/api/captiveportal/voucher/drop_voucher_group/{provider}/{group}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "drop_voucher_group"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "group",
+              "location": "path",
+              "required": true,
+              "rawToken": "$group",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"voucher\",\"drop_voucher_group\",\"$provider,$group\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:expire_voucher:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "expire_voucher",
+          "pathTemplate": "/api/captiveportal/voucher/expire_voucher/{provider}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "expire_voucher"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"voucher\",\"expire_voucher\",\"$provider\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:generate_vouchers:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "generate_vouchers",
+          "pathTemplate": "/api/captiveportal/voucher/generate_vouchers/{provider}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "generate_vouchers"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``POST``\",\"captiveportal\",\"voucher\",\"generate_vouchers\",\"$provider\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:list_providers:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "list_providers",
+          "pathTemplate": "/api/captiveportal/voucher/list_providers",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "list_providers"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"voucher\",\"list_providers\",\"\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:list_voucher_groups:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "list_voucher_groups",
+          "pathTemplate": "/api/captiveportal/voucher/list_voucher_groups/{provider}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "list_voucher_groups"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"voucher\",\"list_voucher_groups\",\"$provider\""
+          }
+        },
+        {
+          "id": "core/captiveportal.rst:captiveportal:voucher:list_vouchers:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "captiveportal",
+          "controller": "voucher",
+          "command": "list_vouchers",
+          "pathTemplate": "/api/captiveportal/voucher/list_vouchers/{provider}/{group}",
+          "pathSegments": [
+            "api",
+            "captiveportal",
+            "voucher",
+            "list_vouchers"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": true,
+              "rawToken": "$provider",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "group",
+              "location": "path",
+              "required": true,
+              "rawToken": "$group",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Captiveportal",
+            "captiveportal",
+            "voucher"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "captiveportal.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/captiveportal.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VoucherController.php",
+            "tableTitleRaw": "Resources (VoucherController.php)",
+            "rowRaw": "\"``GET``\",\"captiveportal\",\"voucher\",\"list_vouchers\",\"$provider,$group\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

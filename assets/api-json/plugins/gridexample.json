@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "gridexample.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Gridexample",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/gridexample.rst:gridexample:service:reconfigure:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "gridexample",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/gridexample/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"gridexample\",\"service\",\"reconfigure\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `GridExample.xml <https://github.com/opnsense/plugins/blob/master/devel/grid_example/src/opnsense/mvc/app/models/OPNsense/GridExample/GridExample.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "add_item",
+          "pathTemplate": "/api/gridexample/settings/add_item",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"gridexample\",\"settings\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "del_item",
+          "pathTemplate": "/api/gridexample/settings/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"gridexample\",\"settings\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/gridexample/settings/get",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"gridexample\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "get_item",
+          "pathTemplate": "/api/gridexample/settings/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"gridexample\",\"settings\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "search_item",
+          "pathTemplate": "/api/gridexample/settings/search_item",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"gridexample\",\"settings\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/gridexample/settings/set",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"gridexample\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "set_item",
+          "pathTemplate": "/api/gridexample/settings/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"gridexample\",\"settings\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/gridexample.rst:gridexample:settings:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "gridexample",
+          "controller": "settings",
+          "command": "toggle_item",
+          "pathTemplate": "/api/gridexample/settings/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "gridexample",
+            "settings",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Gridexample",
+            "gridexample",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "gridexample.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/gridexample.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"gridexample\",\"settings\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

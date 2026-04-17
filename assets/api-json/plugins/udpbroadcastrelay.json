@@ -1,0 +1,871 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "udpbroadcastrelay.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Udpbroadcastrelay",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `UDPBroadcastRelay.xml <https://github.com/opnsense/plugins/blob/master/net/udpbroadcastrelay/src/opnsense/mvc/app/models/OPNsense/UDPBroadcastRelay/UDPBroadcastRelay.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:config:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "config",
+          "pathTemplate": "/api/udpbroadcastrelay/service/config",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "config"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"config\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "get",
+          "pathTemplate": "/api/udpbroadcastrelay/service/get",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:reload:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "reload",
+          "pathTemplate": "/api/udpbroadcastrelay/service/reload",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "reload"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"reload\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:restart:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/udpbroadcastrelay/service/restart/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "restart"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"restart\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "set",
+          "pathTemplate": "/api/udpbroadcastrelay/service/set",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"service\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:start:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/udpbroadcastrelay/service/start/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "start"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"start\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/udpbroadcastrelay/service/status/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "status"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"status\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:service:stop:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/udpbroadcastrelay/service/stop/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "service",
+            "stop"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"service\",\"stop\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:add_relay:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "add_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/add_relay",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "add_relay"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"settings\",\"add_relay\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:del_relay:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "del_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/del_relay/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "del_relay"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"settings\",\"del_relay\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/get",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:get_relay:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "get_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/get_relay/{uuid?}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "get_relay"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"settings\",\"get_relay\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:search_relay:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "search_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/search_relay",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "search_relay"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"udpbroadcastrelay\",\"settings\",\"search_relay\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/set",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:set_relay:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "set_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/set_relay/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "set_relay"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"settings\",\"set_relay\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/udpbroadcastrelay.rst:udpbroadcastrelay:settings:toggle_relay:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "udpbroadcastrelay",
+          "controller": "settings",
+          "command": "toggle_relay",
+          "pathTemplate": "/api/udpbroadcastrelay/settings/toggle_relay/{uuid}",
+          "pathSegments": [
+            "api",
+            "udpbroadcastrelay",
+            "settings",
+            "toggle_relay"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Udpbroadcastrelay",
+            "udpbroadcastrelay",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "udpbroadcastrelay.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/udpbroadcastrelay.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"udpbroadcastrelay\",\"settings\",\"toggle_relay\",\"$uuid\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

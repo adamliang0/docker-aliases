@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "zabbixproxy.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Zabbixproxy",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/net-mgmt/zabbix-proxy/src/opnsense/mvc/app/models/OPNsense/Zabbixproxy/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixproxy",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/zabbixproxy/general/get",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixproxy\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixproxy",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/zabbixproxy/general/set",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixproxy\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixproxy",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/zabbixproxy/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixproxy\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixproxy",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/zabbixproxy/service/restart",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixproxy\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixproxy",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/zabbixproxy/service/start",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixproxy\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixproxy",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/zabbixproxy/service/status",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixproxy\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixproxy.rst:zabbixproxy:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixproxy",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/zabbixproxy/service/stop",
+          "pathSegments": [
+            "api",
+            "zabbixproxy",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixproxy",
+            "zabbixproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixproxy\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

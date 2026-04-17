@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "source": {
+    "category": "be",
+    "sourceFile": "OPNBEcore.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "OPNBECore",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+      "controllerFile": "SyncController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:listServices:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "listServices",
+          "pathTemplate": "/api/opncentral/sync/listServices",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "listServices"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"opncentral\",\"sync\",\"listServices\",\"\""
+          }
+        },
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:listClasses:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "listClasses",
+          "pathTemplate": "/api/opncentral/sync/listClasses",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "listClasses"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"opncentral\",\"sync\",\"listClasses\",\"\""
+          }
+        },
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:metrics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "metrics",
+          "pathTemplate": "/api/opncentral/sync/metrics",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "metrics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"opncentral\",\"sync\",\"metrics\",\"\""
+          }
+        },
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:readConfig:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "readConfig",
+          "pathTemplate": "/api/opncentral/sync/readConfig/{paths}",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "readConfig"
+          ],
+          "pathParams": [
+            {
+              "name": "paths",
+              "location": "path",
+              "required": true,
+              "rawToken": "$paths",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"opncentral\",\"sync\",\"readConfig\",\"$paths\""
+          }
+        },
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "reconfigure",
+          "pathTemplate": "/api/opncentral/sync/reconfigure",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"opncentral\",\"sync\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "be/OPNBEcore.rst:opncentral:sync:restartService:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "opncentral",
+          "controller": "sync",
+          "command": "restartService",
+          "pathTemplate": "/api/opncentral/sync/restartService",
+          "pathSegments": [
+            "api",
+            "opncentral",
+            "sync",
+            "restartService"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "be",
+            "OPNBECore",
+            "opncentral",
+            "sync"
+          ],
+          "source": {
+            "category": "be",
+            "sourceFile": "OPNBEcore.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/be/OPNBEcore.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SyncController.php",
+            "tableTitleRaw": "Resources (SyncController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"opncentral\",\"sync\",\"restartService\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

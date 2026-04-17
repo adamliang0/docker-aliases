@@ -1,0 +1,1042 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "tailscale.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Tailscale",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AuthenticationController.php)",
+      "controllerFile": "AuthenticationController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Authentication.xml <https://github.com/opnsense/plugins/blob/master/security/tailscale/src/opnsense/mvc/app/models/OPNsense/Tailscale/Authentication.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tailscale.rst:tailscale:authentication:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "authentication",
+          "command": "get",
+          "pathTemplate": "/api/tailscale/authentication/get",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "authentication",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "authentication"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AuthenticationController.php",
+            "tableTitleRaw": "Resources (AuthenticationController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"authentication\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:authentication:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "authentication",
+          "command": "set",
+          "pathTemplate": "/api/tailscale/authentication/set",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "authentication",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "authentication"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AuthenticationController.php",
+            "tableTitleRaw": "Resources (AuthenticationController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"authentication\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/tailscale.rst:tailscale:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/tailscale/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/tailscale/service/restart",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/tailscale/service/start",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/tailscale/service/status",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/tailscale/service/stop",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Settings.xml <https://github.com/opnsense/plugins/blob/master/security/tailscale/src/opnsense/mvc/app/models/OPNsense/Tailscale/Settings.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:add_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "add_subnet",
+          "pathTemplate": "/api/tailscale/settings/add_subnet",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "add_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"settings\",\"add_subnet\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:del_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "del_subnet",
+          "pathTemplate": "/api/tailscale/settings/del_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "del_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"settings\",\"del_subnet\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/tailscale/settings/get",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:get_subnet:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "get_subnet",
+          "pathTemplate": "/api/tailscale/settings/get_subnet/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "get_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"settings\",\"get_subnet\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:reload:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "reload",
+          "pathTemplate": "/api/tailscale/settings/reload",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "reload"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"settings\",\"reload\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:search_subnet:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "search_subnet",
+          "pathTemplate": "/api/tailscale/settings/search_subnet",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "search_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tailscale\",\"settings\",\"search_subnet\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/tailscale/settings/set",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:settings:set_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "settings",
+          "command": "set_subnet",
+          "pathTemplate": "/api/tailscale/settings/set_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "settings",
+            "set_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"settings\",\"set_subnet\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (StatusController.php)",
+      "controllerFile": "StatusController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Status.xml <https://github.com/opnsense/plugins/blob/master/security/tailscale/src/opnsense/mvc/app/models/OPNsense/Tailscale/Status.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tailscale.rst:tailscale:status:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "status",
+          "command": "get",
+          "pathTemplate": "/api/tailscale/status/get",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "status",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"status\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:status:ip:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "status",
+          "command": "ip",
+          "pathTemplate": "/api/tailscale/status/ip",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "status",
+            "ip"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"status\",\"ip\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:status:net:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "status",
+          "command": "net",
+          "pathTemplate": "/api/tailscale/status/net",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "status",
+            "net"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"status\",\"net\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:status:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tailscale",
+          "controller": "status",
+          "command": "set",
+          "pathTemplate": "/api/tailscale/status/set",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "status",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``POST``\",\"tailscale\",\"status\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tailscale.rst:tailscale:status:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tailscale",
+          "controller": "status",
+          "command": "status",
+          "pathTemplate": "/api/tailscale/status/status",
+          "pathSegments": [
+            "api",
+            "tailscale",
+            "status",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tailscale",
+            "tailscale",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tailscale.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tailscale.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"tailscale\",\"status\",\"status\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

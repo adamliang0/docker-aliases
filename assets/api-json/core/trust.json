@@ -1,0 +1,1574 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "trust.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Trust",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CaController.php)",
+      "controllerFile": "CaController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Ca.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Trust/Ca.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/trust.rst:trust:ca:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "add",
+          "pathTemplate": "/api/trust/ca/add",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "add"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"ca\",\"add\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:ca_info:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "ca_info",
+          "pathTemplate": "/api/trust/ca/ca_info/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "ca_info"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"ca\",\"ca_info\",\"$caref\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:ca_list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "ca_list",
+          "pathTemplate": "/api/trust/ca/ca_list",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "ca_list"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"ca\",\"ca_list\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "del",
+          "pathTemplate": "/api/trust/ca/del/{uuid}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"ca\",\"del\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:generate_file:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "generate_file",
+          "pathTemplate": "/api/trust/ca/generate_file/{uuid?}/{type?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "generate_file"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "type",
+              "location": "path",
+              "required": false,
+              "rawToken": "$type=crt",
+              "defaultValue": "crt",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"ca\",\"generate_file\",\"$uuid=null,$type=crt\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "get",
+          "pathTemplate": "/api/trust/ca/get/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"ca\",\"get\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:raw_dump:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "raw_dump",
+          "pathTemplate": "/api/trust/ca/raw_dump/{uuid}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "raw_dump"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"ca\",\"raw_dump\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:search:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "search",
+          "pathTemplate": "/api/trust/ca/search",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``GET,POST``\",\"trust\",\"ca\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:ca:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "ca",
+          "command": "set",
+          "pathTemplate": "/api/trust/ca/set/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "ca",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "ca"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CaController.php",
+            "tableTitleRaw": "Resources (CaController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"ca\",\"set\",\"$uuid=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CertController.php)",
+      "controllerFile": "CertController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Cert.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Trust/Cert.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/trust.rst:trust:cert:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "add",
+          "pathTemplate": "/api/trust/cert/add",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "add"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"cert\",\"add\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:ca_info:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "ca_info",
+          "pathTemplate": "/api/trust/cert/ca_info/{caref?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "ca_info"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": false,
+              "rawToken": "$caref=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"cert\",\"ca_info\",\"$caref=null\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:ca_list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "ca_list",
+          "pathTemplate": "/api/trust/cert/ca_list",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "ca_list"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"cert\",\"ca_list\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "del",
+          "pathTemplate": "/api/trust/cert/del/{uuid}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"cert\",\"del\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:generate_file:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "generate_file",
+          "pathTemplate": "/api/trust/cert/generate_file/{uuid?}/{type?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "generate_file"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "type",
+              "location": "path",
+              "required": false,
+              "rawToken": "$type=crt",
+              "defaultValue": "crt",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"cert\",\"generate_file\",\"$uuid=null,$type=crt\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "get",
+          "pathTemplate": "/api/trust/cert/get/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"cert\",\"get\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:raw_dump:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "raw_dump",
+          "pathTemplate": "/api/trust/cert/raw_dump/{uuid}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "raw_dump"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"cert\",\"raw_dump\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:search:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "search",
+          "pathTemplate": "/api/trust/cert/search",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET,POST``\",\"trust\",\"cert\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "set",
+          "pathTemplate": "/api/trust/cert/set/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"cert\",\"set\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:cert:user_list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "cert",
+          "command": "user_list",
+          "pathTemplate": "/api/trust/cert/user_list",
+          "pathSegments": [
+            "api",
+            "trust",
+            "cert",
+            "user_list"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "cert"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CertController.php",
+            "tableTitleRaw": "Resources (CertController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"cert\",\"user_list\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CrlController.php)",
+      "controllerFile": "CrlController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/trust.rst:trust:crl:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "del",
+          "pathTemplate": "/api/trust/crl/del/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"crl\",\"del\",\"$caref\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:crl:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "get",
+          "pathTemplate": "/api/trust/crl/get/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"crl\",\"get\",\"$caref\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:crl:get_ocsp_info_data:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "get_ocsp_info_data",
+          "pathTemplate": "/api/trust/crl/get_ocsp_info_data/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "get_ocsp_info_data"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"crl\",\"get_ocsp_info_data\",\"$caref\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:crl:raw_dump:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "raw_dump",
+          "pathTemplate": "/api/trust/crl/raw_dump/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "raw_dump"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"crl\",\"raw_dump\",\"$caref\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:crl:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "search",
+          "pathTemplate": "/api/trust/crl/search",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"crl\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:crl:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "crl",
+          "command": "set",
+          "pathTemplate": "/api/trust/crl/set/{caref}",
+          "pathSegments": [
+            "api",
+            "trust",
+            "crl",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "caref",
+              "location": "path",
+              "required": true,
+              "rawToken": "$caref",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "crl"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CrlController.php",
+            "tableTitleRaw": "Resources (CrlController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"crl\",\"set\",\"$caref\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Trust/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/trust.rst:trust:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trust",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/trust/settings/get",
+          "pathSegments": [
+            "api",
+            "trust",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trust\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:settings:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "settings",
+          "command": "reconfigure",
+          "pathTemplate": "/api/trust/settings/reconfigure",
+          "pathSegments": [
+            "api",
+            "trust",
+            "settings",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"settings\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/trust.rst:trust:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trust",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/trust/settings/set",
+          "pathSegments": [
+            "api",
+            "trust",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trust",
+            "trust",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trust.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trust.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trust\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "smart.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Smart",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/smart.rst:smart:service:abort:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "smart",
+          "controller": "service",
+          "command": "abort",
+          "pathTemplate": "/api/smart/service/abort",
+          "pathSegments": [
+            "api",
+            "smart",
+            "service",
+            "abort"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Smart",
+            "smart",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "smart.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"smart\",\"service\",\"abort\",\"\""
+          }
+        },
+        {
+          "id": "plugins/smart.rst:smart:service:info:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "smart",
+          "controller": "service",
+          "command": "info",
+          "pathTemplate": "/api/smart/service/info",
+          "pathSegments": [
+            "api",
+            "smart",
+            "service",
+            "info"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Smart",
+            "smart",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "smart.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"smart\",\"service\",\"info\",\"\""
+          }
+        },
+        {
+          "id": "plugins/smart.rst:smart:service:list:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "smart",
+          "controller": "service",
+          "command": "list",
+          "pathTemplate": "/api/smart/service/list/{details?}",
+          "pathSegments": [
+            "api",
+            "smart",
+            "service",
+            "list"
+          ],
+          "pathParams": [
+            {
+              "name": "details",
+              "location": "path",
+              "required": false,
+              "rawToken": "$details=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Smart",
+            "smart",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "smart.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"smart\",\"service\",\"list\",\"$details=null\""
+          }
+        },
+        {
+          "id": "plugins/smart.rst:smart:service:logs:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "smart",
+          "controller": "service",
+          "command": "logs",
+          "pathTemplate": "/api/smart/service/logs",
+          "pathSegments": [
+            "api",
+            "smart",
+            "service",
+            "logs"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Smart",
+            "smart",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "smart.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"smart\",\"service\",\"logs\",\"\""
+          }
+        },
+        {
+          "id": "plugins/smart.rst:smart:service:test:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "smart",
+          "controller": "service",
+          "command": "test",
+          "pathTemplate": "/api/smart/service/test",
+          "pathSegments": [
+            "api",
+            "smart",
+            "service",
+            "test"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Smart",
+            "smart",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "smart.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/smart.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"smart\",\"service\",\"test\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

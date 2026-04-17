@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "dechw.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dechw.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Dechw",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (InfoController.php)",
+      "controllerFile": "InfoController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dechw.rst:dechw:info:power_status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dechw",
+          "controller": "info",
+          "command": "power_status",
+          "pathTemplate": "/api/dechw/info/power_status",
+          "pathSegments": [
+            "api",
+            "dechw",
+            "info",
+            "power_status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dechw",
+            "dechw",
+            "info"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dechw.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dechw.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InfoController.php",
+            "tableTitleRaw": "Resources (InfoController.php)",
+            "rowRaw": "\"``GET``\",\"dechw\",\"info\",\"power_status\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

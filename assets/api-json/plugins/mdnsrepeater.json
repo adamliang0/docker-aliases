@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "mdnsrepeater.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Mdnsrepeater",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/mdnsrepeater/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"mdnsrepeater\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/mdnsrepeater/service/restart",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"mdnsrepeater\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/mdnsrepeater/service/start",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"mdnsrepeater\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/mdnsrepeater/service/status",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"mdnsrepeater\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/mdnsrepeater/service/stop",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"mdnsrepeater\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `MDNSRepeater.xml <https://github.com/opnsense/plugins/blob/master/net/mdns-repeater/src/opnsense/mvc/app/models/OPNsense/MDNSRepeater/MDNSRepeater.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/mdnsrepeater/settings/get",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"mdnsrepeater\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/mdnsrepeater.rst:mdnsrepeater:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "mdnsrepeater",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/mdnsrepeater/settings/set",
+          "pathSegments": [
+            "api",
+            "mdnsrepeater",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Mdnsrepeater",
+            "mdnsrepeater",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "mdnsrepeater.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/mdnsrepeater.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"mdnsrepeater\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

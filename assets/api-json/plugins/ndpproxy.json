@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "ndpproxy.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Ndpproxy",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `NdpProxy.xml <https://github.com/opnsense/plugins/blob/master/net/ndp-proxy-go/src/opnsense/mvc/app/models/OPNsense/NdpProxy/NdpProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:add_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "add_alias",
+          "pathTemplate": "/api/ndpproxy/general/add_alias",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "add_alias"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"general\",\"add_alias\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:del_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "del_alias",
+          "pathTemplate": "/api/ndpproxy/general/del_alias/{uuid}",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "del_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"general\",\"del_alias\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/ndpproxy/general/get",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"ndpproxy\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:get_alias:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "get_alias",
+          "pathTemplate": "/api/ndpproxy/general/get_alias/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "get_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"ndpproxy\",\"general\",\"get_alias\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:search_alias:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "search_alias",
+          "pathTemplate": "/api/ndpproxy/general/search_alias",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "search_alias"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ndpproxy\",\"general\",\"search_alias\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/ndpproxy/general/set",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"general\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:general:set_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "general",
+          "command": "set_alias",
+          "pathTemplate": "/api/ndpproxy/general/set_alias/{uuid}",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "general",
+            "set_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"general\",\"set_alias\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/ndpproxy/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/ndpproxy/service/restart",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/ndpproxy/service/start",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ndpproxy",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/ndpproxy/service/status",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ndpproxy\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ndpproxy.rst:ndpproxy:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ndpproxy",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/ndpproxy/service/stop",
+          "pathSegments": [
+            "api",
+            "ndpproxy",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ndpproxy",
+            "ndpproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ndpproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ndpproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ndpproxy\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

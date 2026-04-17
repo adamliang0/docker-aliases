@@ -1,0 +1,1453 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "trafficshaper.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Trafficshaper",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:service:flushreload:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "service",
+          "command": "flushreload",
+          "pathTemplate": "/api/trafficshaper/service/flushreload",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "service",
+            "flushreload"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"service\",\"flushreload\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/trafficshaper/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:service:statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "service",
+          "command": "statistics",
+          "pathTemplate": "/api/trafficshaper/service/statistics",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "service",
+            "statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"service\",\"statistics\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `TrafficShaper.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/TrafficShaper/TrafficShaper.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:add_pipe:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "add_pipe",
+          "pathTemplate": "/api/trafficshaper/settings/add_pipe",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "add_pipe"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"add_pipe\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:add_queue:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "add_queue",
+          "pathTemplate": "/api/trafficshaper/settings/add_queue",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "add_queue"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"add_queue\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "add_rule",
+          "pathTemplate": "/api/trafficshaper/settings/add_rule",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:del_pipe:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "del_pipe",
+          "pathTemplate": "/api/trafficshaper/settings/del_pipe/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "del_pipe"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"del_pipe\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:del_queue:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "del_queue",
+          "pathTemplate": "/api/trafficshaper/settings/del_queue/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "del_queue"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"del_queue\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "del_rule",
+          "pathTemplate": "/api/trafficshaper/settings/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:download_pipes:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "download_pipes",
+          "pathTemplate": "/api/trafficshaper/settings/download_pipes",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "download_pipes"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"download_pipes\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:download_queues:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "download_queues",
+          "pathTemplate": "/api/trafficshaper/settings/download_queues",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "download_queues"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"download_queues\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/trafficshaper/settings/get",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:get_pipe:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "get_pipe",
+          "pathTemplate": "/api/trafficshaper/settings/get_pipe/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "get_pipe"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"get_pipe\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:get_queue:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "get_queue",
+          "pathTemplate": "/api/trafficshaper/settings/get_queue/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "get_queue"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"get_queue\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "get_rule",
+          "pathTemplate": "/api/trafficshaper/settings/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"trafficshaper\",\"settings\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:search_pipes:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "search_pipes",
+          "pathTemplate": "/api/trafficshaper/settings/search_pipes",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "search_pipes"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"trafficshaper\",\"settings\",\"search_pipes\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:search_queues:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "search_queues",
+          "pathTemplate": "/api/trafficshaper/settings/search_queues",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "search_queues"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"trafficshaper\",\"settings\",\"search_queues\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:search_rules:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "search_rules",
+          "pathTemplate": "/api/trafficshaper/settings/search_rules",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "search_rules"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"trafficshaper\",\"settings\",\"search_rules\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/trafficshaper/settings/set",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:set_pipe:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "set_pipe",
+          "pathTemplate": "/api/trafficshaper/settings/set_pipe/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "set_pipe"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"set_pipe\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:set_queue:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "set_queue",
+          "pathTemplate": "/api/trafficshaper/settings/set_queue/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "set_queue"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"set_queue\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "set_rule",
+          "pathTemplate": "/api/trafficshaper/settings/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:toggle_pipe:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "toggle_pipe",
+          "pathTemplate": "/api/trafficshaper/settings/toggle_pipe/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "toggle_pipe"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"toggle_pipe\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:toggle_queue:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "toggle_queue",
+          "pathTemplate": "/api/trafficshaper/settings/toggle_queue/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "toggle_queue"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"toggle_queue\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/trafficshaper/settings/toggle_rule/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"toggle_rule\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:upload_pipes:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "upload_pipes",
+          "pathTemplate": "/api/trafficshaper/settings/upload_pipes",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "upload_pipes"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"upload_pipes\",\"\""
+          }
+        },
+        {
+          "id": "core/trafficshaper.rst:trafficshaper:settings:upload_queues:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "trafficshaper",
+          "controller": "settings",
+          "command": "upload_queues",
+          "pathTemplate": "/api/trafficshaper/settings/upload_queues",
+          "pathSegments": [
+            "api",
+            "trafficshaper",
+            "settings",
+            "upload_queues"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Trafficshaper",
+            "trafficshaper",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "trafficshaper.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/trafficshaper.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"trafficshaper\",\"settings\",\"upload_queues\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

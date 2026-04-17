@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "nut.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Nut",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (DiagnosticsController.php)",
+      "controllerFile": "DiagnosticsController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/nut.rst:nut:diagnostics:upsstatus:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "nut",
+          "controller": "diagnostics",
+          "command": "upsstatus",
+          "pathTemplate": "/api/nut/diagnostics/upsstatus",
+          "pathSegments": [
+            "api",
+            "nut",
+            "diagnostics",
+            "upsstatus"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "diagnostics"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DiagnosticsController.php",
+            "tableTitleRaw": "Resources (DiagnosticsController.php)",
+            "rowRaw": "\"``GET``\",\"nut\",\"diagnostics\",\"upsstatus\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/nut.rst:nut:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nut",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/nut/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "nut",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nut\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nut.rst:nut:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nut",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/nut/service/restart",
+          "pathSegments": [
+            "api",
+            "nut",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nut\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nut.rst:nut:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nut",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/nut/service/start",
+          "pathSegments": [
+            "api",
+            "nut",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nut\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nut.rst:nut:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "nut",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/nut/service/status",
+          "pathSegments": [
+            "api",
+            "nut",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"nut\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nut.rst:nut:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nut",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/nut/service/stop",
+          "pathSegments": [
+            "api",
+            "nut",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nut\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Nut.xml <https://github.com/opnsense/plugins/blob/master/sysutils/nut/src/opnsense/mvc/app/models/OPNsense/Nut/Nut.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/nut.rst:nut:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "nut",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/nut/settings/get",
+          "pathSegments": [
+            "api",
+            "nut",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"nut\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nut.rst:nut:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nut",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/nut/settings/set",
+          "pathSegments": [
+            "api",
+            "nut",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nut",
+            "nut",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nut.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nut.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"nut\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

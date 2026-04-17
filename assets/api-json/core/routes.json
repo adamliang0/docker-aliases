@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "routes.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Routes",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GatewayController.php)",
+      "controllerFile": "GatewayController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/routes.rst:routes:gateway:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "routes",
+          "controller": "gateway",
+          "command": "status",
+          "pathTemplate": "/api/routes/gateway/status",
+          "pathSegments": [
+            "api",
+            "routes",
+            "gateway",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "gateway"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GatewayController.php",
+            "tableTitleRaw": "Resources (GatewayController.php)",
+            "rowRaw": "\"``GET``\",\"routes\",\"gateway\",\"status\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RoutesController.php)",
+      "controllerFile": "RoutesController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Route.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Routes/Route.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/routes.rst:routes:routes:addroute:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "addroute",
+          "pathTemplate": "/api/routes/routes/addroute",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "addroute"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"addroute\",\"\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:delroute:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "delroute",
+          "pathTemplate": "/api/routes/routes/delroute/{uuid}",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "delroute"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"delroute\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "get",
+          "pathTemplate": "/api/routes/routes/get",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``GET``\",\"routes\",\"routes\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:getroute:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "getroute",
+          "pathTemplate": "/api/routes/routes/getroute/{uuid?}",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "getroute"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``GET``\",\"routes\",\"routes\",\"getroute\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "reconfigure",
+          "pathTemplate": "/api/routes/routes/reconfigure",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:searchroute:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "searchroute",
+          "pathTemplate": "/api/routes/routes/searchroute",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "searchroute"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``GET,POST``\",\"routes\",\"routes\",\"searchroute\",\"\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "set",
+          "pathTemplate": "/api/routes/routes/set",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:setroute:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "setroute",
+          "pathTemplate": "/api/routes/routes/setroute/{uuid}",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "setroute"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"setroute\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/routes.rst:routes:routes:toggleroute:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "routes",
+          "controller": "routes",
+          "command": "toggleroute",
+          "pathTemplate": "/api/routes/routes/toggleroute/{uuid}/{disabled?}",
+          "pathSegments": [
+            "api",
+            "routes",
+            "routes",
+            "toggleroute"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "disabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$disabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Routes",
+            "routes",
+            "routes"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "routes.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/routes.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RoutesController.php",
+            "tableTitleRaw": "Resources (RoutesController.php)",
+            "rowRaw": "\"``POST``\",\"routes\",\"routes\",\"toggleroute\",\"$uuid,$disabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

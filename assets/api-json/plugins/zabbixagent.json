@@ -1,0 +1,1009 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "zabbixagent.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Zabbixagent",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/zabbixagent/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/zabbixagent/service/restart",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/zabbixagent/service/start",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixagent",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/zabbixagent/service/status",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixagent\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/zabbixagent/service/stop",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `ZabbixAgent.xml <https://github.com/opnsense/plugins/blob/master/net-mgmt/zabbix-agent/src/opnsense/mvc/app/models/OPNsense/ZabbixAgent/ZabbixAgent.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:add_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "add_alias",
+          "pathTemplate": "/api/zabbixagent/settings/add_alias",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "add_alias"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"add_alias\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:add_userparameter:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "add_userparameter",
+          "pathTemplate": "/api/zabbixagent/settings/add_userparameter",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "add_userparameter"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"add_userparameter\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:del_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "del_alias",
+          "pathTemplate": "/api/zabbixagent/settings/del_alias/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "del_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"del_alias\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:del_userparameter:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "del_userparameter",
+          "pathTemplate": "/api/zabbixagent/settings/del_userparameter/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "del_userparameter"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"del_userparameter\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/zabbixagent/settings/get",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixagent\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:get_alias:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "get_alias",
+          "pathTemplate": "/api/zabbixagent/settings/get_alias/{uuid?}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "get_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixagent\",\"settings\",\"get_alias\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:get_userparameter:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "get_userparameter",
+          "pathTemplate": "/api/zabbixagent/settings/get_userparameter/{uuid?}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "get_userparameter"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"zabbixagent\",\"settings\",\"get_userparameter\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:search_aliases:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "search_aliases",
+          "pathTemplate": "/api/zabbixagent/settings/search_aliases",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "search_aliases"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"zabbixagent\",\"settings\",\"search_aliases\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:search_userparameters:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "search_userparameters",
+          "pathTemplate": "/api/zabbixagent/settings/search_userparameters",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "search_userparameters"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"zabbixagent\",\"settings\",\"search_userparameters\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/zabbixagent/settings/set",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:set_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "set_alias",
+          "pathTemplate": "/api/zabbixagent/settings/set_alias/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "set_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"set_alias\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:set_userparameter:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "set_userparameter",
+          "pathTemplate": "/api/zabbixagent/settings/set_userparameter/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "set_userparameter"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"set_userparameter\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:toggle_alias:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "toggle_alias",
+          "pathTemplate": "/api/zabbixagent/settings/toggle_alias/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "toggle_alias"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"toggle_alias\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/zabbixagent.rst:zabbixagent:settings:toggle_userparameter:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "zabbixagent",
+          "controller": "settings",
+          "command": "toggle_userparameter",
+          "pathTemplate": "/api/zabbixagent/settings/toggle_userparameter/{uuid}",
+          "pathSegments": [
+            "api",
+            "zabbixagent",
+            "settings",
+            "toggle_userparameter"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Zabbixagent",
+            "zabbixagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "zabbixagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/zabbixagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"zabbixagent\",\"settings\",\"toggle_userparameter\",\"$uuid\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

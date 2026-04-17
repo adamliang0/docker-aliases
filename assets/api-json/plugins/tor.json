@@ -1,0 +1,2661 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "tor.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Tor",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ExitaclController.php)",
+      "controllerFile": "ExitaclController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `ACLExitPolicy.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/ACLExitPolicy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:exitacl:addacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "addacl",
+          "pathTemplate": "/api/tor/exitacl/addacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "addacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"exitacl\",\"addacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:delacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "delacl",
+          "pathTemplate": "/api/tor/exitacl/delacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "delacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"exitacl\",\"delacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "get",
+          "pathTemplate": "/api/tor/exitacl/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"exitacl\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:getacl:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "getacl",
+          "pathTemplate": "/api/tor/exitacl/getacl/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "getacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"exitacl\",\"getacl\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:searchacl:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "searchacl",
+          "pathTemplate": "/api/tor/exitacl/searchacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "searchacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tor\",\"exitacl\",\"searchacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "set",
+          "pathTemplate": "/api/tor/exitacl/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"exitacl\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:setacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "setacl",
+          "pathTemplate": "/api/tor/exitacl/setacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "setacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"exitacl\",\"setacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:exitacl:toggleacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "exitacl",
+          "command": "toggleacl",
+          "pathTemplate": "/api/tor/exitacl/toggleacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "exitacl",
+            "toggleacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "exitacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ExitaclController.php",
+            "tableTitleRaw": "Resources (ExitaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"exitacl\",\"toggleacl\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:general:addhidservauth:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "addhidservauth",
+          "pathTemplate": "/api/tor/general/addhidservauth",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "addhidservauth"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"general\",\"addhidservauth\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:delhidservauth:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "delhidservauth",
+          "pathTemplate": "/api/tor/general/delhidservauth/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "delhidservauth"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"general\",\"delhidservauth\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/tor/general/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:gethidservauth:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "gethidservauth",
+          "pathTemplate": "/api/tor/general/gethidservauth/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "gethidservauth"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"general\",\"gethidservauth\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:searchhidservauth:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "searchhidservauth",
+          "pathTemplate": "/api/tor/general/searchhidservauth",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "searchhidservauth"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tor\",\"general\",\"searchhidservauth\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/tor/general/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"general\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:sethidservauth:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "sethidservauth",
+          "pathTemplate": "/api/tor/general/sethidservauth/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "sethidservauth"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"general\",\"sethidservauth\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:general:togglehidservauth:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "general",
+          "command": "togglehidservauth",
+          "pathTemplate": "/api/tor/general/togglehidservauth/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "general",
+            "togglehidservauth"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"general\",\"togglehidservauth\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (HiddenserviceController.php)",
+      "controllerFile": "HiddenserviceController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `HiddenService.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/HiddenService.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:addservice:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "addservice",
+          "pathTemplate": "/api/tor/hiddenservice/addservice",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "addservice"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenservice\",\"addservice\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:delservice:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "delservice",
+          "pathTemplate": "/api/tor/hiddenservice/delservice/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "delservice"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenservice\",\"delservice\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "get",
+          "pathTemplate": "/api/tor/hiddenservice/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"hiddenservice\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:getservice:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "getservice",
+          "pathTemplate": "/api/tor/hiddenservice/getservice/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "getservice"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"hiddenservice\",\"getservice\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:searchservice:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "searchservice",
+          "pathTemplate": "/api/tor/hiddenservice/searchservice",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "searchservice"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tor\",\"hiddenservice\",\"searchservice\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "set",
+          "pathTemplate": "/api/tor/hiddenservice/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenservice\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:setservice:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "setservice",
+          "pathTemplate": "/api/tor/hiddenservice/setservice/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "setservice"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenservice\",\"setservice\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenservice:toggleservice:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenservice",
+          "command": "toggleservice",
+          "pathTemplate": "/api/tor/hiddenservice/toggleservice/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenservice",
+            "toggleservice"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenservice"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceController.php",
+            "tableTitleRaw": "Service (HiddenserviceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenservice\",\"toggleservice\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (HiddenserviceaclController.php)",
+      "controllerFile": "HiddenserviceaclController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `HiddenServiceACL.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/HiddenServiceACL.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:addacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "addacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/addacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "addacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenserviceacl\",\"addacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:delacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "delacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/delacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "delacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenserviceacl\",\"delacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "get",
+          "pathTemplate": "/api/tor/hiddenserviceacl/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"hiddenserviceacl\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:getacl:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "getacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/getacl/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "getacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"hiddenserviceacl\",\"getacl\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:searchacl:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "searchacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/searchacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "searchacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tor\",\"hiddenserviceacl\",\"searchacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "set",
+          "pathTemplate": "/api/tor/hiddenserviceacl/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenserviceacl\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:setacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "setacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/setacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "setacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenserviceacl\",\"setacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:hiddenserviceacl:toggleacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "hiddenserviceacl",
+          "command": "toggleacl",
+          "pathTemplate": "/api/tor/hiddenserviceacl/toggleacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "hiddenserviceacl",
+            "toggleacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "hiddenserviceacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "HiddenserviceaclController.php",
+            "tableTitleRaw": "Service (HiddenserviceaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"hiddenserviceacl\",\"toggleacl\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RelayController.php)",
+      "controllerFile": "RelayController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Relay.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/Relay.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:relay:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "relay",
+          "command": "get",
+          "pathTemplate": "/api/tor/relay/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "relay",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "relay"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RelayController.php",
+            "tableTitleRaw": "Resources (RelayController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"relay\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:relay:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "relay",
+          "command": "set",
+          "pathTemplate": "/api/tor/relay/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "relay",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "relay"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RelayController.php",
+            "tableTitleRaw": "Resources (RelayController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"relay\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:service:circuits:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "circuits",
+          "pathTemplate": "/api/tor/service/circuits",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "circuits"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"service\",\"circuits\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:get_hidden_services:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "get_hidden_services",
+          "pathTemplate": "/api/tor/service/get_hidden_services",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "get_hidden_services"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"service\",\"get_hidden_services\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/tor/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/tor/service/restart",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/tor/service/start",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/tor/service/status",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/tor/service/stop",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"service\",\"stop\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:service:streams:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "service",
+          "command": "streams",
+          "pathTemplate": "/api/tor/service/streams",
+          "pathSegments": [
+            "api",
+            "tor",
+            "service",
+            "streams"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"service\",\"streams\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SocksaclController.php)",
+      "controllerFile": "SocksaclController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `ACLSocksPolicy.xml <https://github.com/opnsense/plugins/blob/master/security/tor/src/opnsense/mvc/app/models/OPNsense/Tor/ACLSocksPolicy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/tor.rst:tor:socksacl:addacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "addacl",
+          "pathTemplate": "/api/tor/socksacl/addacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "addacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"socksacl\",\"addacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:delacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "delacl",
+          "pathTemplate": "/api/tor/socksacl/delacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "delacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"socksacl\",\"delacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "get",
+          "pathTemplate": "/api/tor/socksacl/get",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"socksacl\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:getacl:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "getacl",
+          "pathTemplate": "/api/tor/socksacl/getacl/{uuid?}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "getacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``GET``\",\"tor\",\"socksacl\",\"getacl\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:searchacl:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "searchacl",
+          "pathTemplate": "/api/tor/socksacl/searchacl",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "searchacl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``GET,POST``\",\"tor\",\"socksacl\",\"searchacl\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "set",
+          "pathTemplate": "/api/tor/socksacl/set",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"socksacl\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:setacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "setacl",
+          "pathTemplate": "/api/tor/socksacl/setacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "setacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"socksacl\",\"setacl\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/tor.rst:tor:socksacl:toggleacl:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "tor",
+          "controller": "socksacl",
+          "command": "toggleacl",
+          "pathTemplate": "/api/tor/socksacl/toggleacl/{uuid}",
+          "pathSegments": [
+            "api",
+            "tor",
+            "socksacl",
+            "toggleacl"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Tor",
+            "tor",
+            "socksacl"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "tor.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/tor.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SocksaclController.php",
+            "tableTitleRaw": "Resources (SocksaclController.php)",
+            "rowRaw": "\"``POST``\",\"tor\",\"socksacl\",\"toggleacl\",\"$uuid\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "dhcpv4.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Dhcpv4",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (LeasesController.php)",
+      "controllerFile": "LeasesController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:leases:del_lease:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv4",
+          "controller": "leases",
+          "command": "del_lease",
+          "pathTemplate": "/api/dhcpv4/leases/del_lease/{ip}",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "leases",
+            "del_lease"
+          ],
+          "pathParams": [
+            {
+              "name": "ip",
+              "location": "path",
+              "required": true,
+              "rawToken": "$ip",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "leases"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv4\",\"leases\",\"del_lease\",\"$ip\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:leases:search_lease:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dhcpv4",
+          "controller": "leases",
+          "command": "search_lease",
+          "pathTemplate": "/api/dhcpv4/leases/search_lease",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "leases",
+            "search_lease"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "leases"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"dhcpv4\",\"leases\",\"search_lease\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv4",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/dhcpv4/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv4\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv4",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/dhcpv4/service/restart",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv4\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv4",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/dhcpv4/service/start",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv4\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dhcpv4",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/dhcpv4/service/status",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"dhcpv4\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv4.rst:dhcpv4:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv4",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/dhcpv4/service/stop",
+          "pathSegments": [
+            "api",
+            "dhcpv4",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv4",
+            "dhcpv4",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv4.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv4.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv4\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

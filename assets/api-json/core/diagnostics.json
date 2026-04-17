@@ -1,0 +1,4897 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "diagnostics.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Diagnostics",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ActivityController.php)",
+      "controllerFile": "ActivityController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:activity:get_activity:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "activity",
+          "command": "get_activity",
+          "pathTemplate": "/api/diagnostics/activity/get_activity",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "activity",
+            "get_activity"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "activity"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ActivityController.php",
+            "tableTitleRaw": "Resources (ActivityController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"activity\",\"get_activity\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CpuUsageController.php)",
+      "controllerFile": "CpuUsageController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:cpu_usage:get_c_p_u_type:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "cpu_usage",
+          "command": "get_c_p_u_type",
+          "pathTemplate": "/api/diagnostics/cpu_usage/get_c_p_u_type",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "cpu_usage",
+            "get_c_p_u_type"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "cpu_usage"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CpuUsageController.php",
+            "tableTitleRaw": "Resources (CpuUsageController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"cpu_usage\",\"get_c_p_u_type\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:cpu_usage:stream:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "cpu_usage",
+          "command": "stream",
+          "pathTemplate": "/api/diagnostics/cpu_usage/stream",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "cpu_usage",
+            "stream"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "cpu_usage"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CpuUsageController.php",
+            "tableTitleRaw": "Resources (CpuUsageController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"cpu_usage\",\"stream\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (DnsController.php)",
+      "controllerFile": "DnsController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:dns:reverse_lookup:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "dns",
+          "command": "reverse_lookup",
+          "pathTemplate": "/api/diagnostics/dns/reverse_lookup",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "dns",
+            "reverse_lookup"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "dns"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DnsController.php",
+            "tableTitleRaw": "Resources (DnsController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"dns\",\"reverse_lookup\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (DnsDiagnosticsController.php)",
+      "controllerFile": "DnsDiagnosticsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `DnsDiagnostics.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/DnsDiagnostics.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:dns_diagnostics:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "dns_diagnostics",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/dns_diagnostics/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "dns_diagnostics",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "dns_diagnostics"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DnsDiagnosticsController.php",
+            "tableTitleRaw": "Resources (DnsDiagnosticsController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"dns_diagnostics\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:dns_diagnostics:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "dns_diagnostics",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/dns_diagnostics/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "dns_diagnostics",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "dns_diagnostics"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DnsDiagnosticsController.php",
+            "tableTitleRaw": "Resources (DnsDiagnosticsController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"dns_diagnostics\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (FirewallController.php)",
+      "controllerFile": "FirewallController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:del_state:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "del_state",
+          "pathTemplate": "/api/diagnostics/firewall/del_state/{stateid}/{creatorid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "del_state"
+          ],
+          "pathParams": [
+            {
+              "name": "stateid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$stateid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "creatorid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$creatorid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"del_state\",\"$stateid,$creatorid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:flush_sources:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "flush_sources",
+          "pathTemplate": "/api/diagnostics/firewall/flush_sources",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "flush_sources"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"flush_sources\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:flush_states:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "flush_states",
+          "pathTemplate": "/api/diagnostics/firewall/flush_states",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "flush_states"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"flush_states\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:kill_states:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "kill_states",
+          "pathTemplate": "/api/diagnostics/firewall/kill_states",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "kill_states"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"kill_states\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:list_rule_ids:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "list_rule_ids",
+          "pathTemplate": "/api/diagnostics/firewall/list_rule_ids",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "list_rule_ids"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"list_rule_ids\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "log",
+          "pathTemplate": "/api/diagnostics/firewall/log",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "log"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"log\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:log_filters:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "log_filters",
+          "pathTemplate": "/api/diagnostics/firewall/log_filters",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "log_filters"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"log_filters\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:pf_states:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "pf_states",
+          "pathTemplate": "/api/diagnostics/firewall/pf_states",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "pf_states"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"pf_states\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:pf_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "pf_statistics",
+          "pathTemplate": "/api/diagnostics/firewall/pf_statistics/{section?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "pf_statistics"
+          ],
+          "pathParams": [
+            {
+              "name": "section",
+              "location": "path",
+              "required": false,
+              "rawToken": "$section=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"pf_statistics\",\"$section=null\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:query_pf_top:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "query_pf_top",
+          "pathTemplate": "/api/diagnostics/firewall/query_pf_top",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "query_pf_top"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"query_pf_top\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:query_states:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "query_states",
+          "pathTemplate": "/api/diagnostics/firewall/query_states",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "query_states"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"firewall\",\"query_states\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:stats:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "stats",
+          "pathTemplate": "/api/diagnostics/firewall/stats",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "stats"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"stats\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:firewall:stream_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "firewall",
+          "command": "stream_log",
+          "pathTemplate": "/api/diagnostics/firewall/stream_log",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "firewall",
+            "stream_log"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "firewall"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FirewallController.php",
+            "tableTitleRaw": "Resources (FirewallController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"firewall\",\"stream_log\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (InterfaceController.php)",
+      "controllerFile": "InterfaceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:_carp_status:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "_carp_status",
+          "pathTemplate": "/api/diagnostics/interface/_carp_status/{status}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "_carp_status"
+          ],
+          "pathParams": [
+            {
+              "name": "status",
+              "location": "path",
+              "required": true,
+              "rawToken": "$status",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"interface\",\"_carp_status\",\"$status\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:del_route:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "del_route",
+          "pathTemplate": "/api/diagnostics/interface/del_route",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "del_route"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"interface\",\"del_route\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:flush_arp:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "flush_arp",
+          "pathTemplate": "/api/diagnostics/interface/flush_arp",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "flush_arp"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"interface\",\"flush_arp\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_arp:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_arp",
+          "pathTemplate": "/api/diagnostics/interface/get_arp",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_arp"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_arp\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_bpf_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_bpf_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_bpf_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_bpf_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_bpf_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_interface_config:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_interface_config",
+          "pathTemplate": "/api/diagnostics/interface/get_interface_config",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_interface_config"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_interface_config\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_interface_names:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_interface_names",
+          "pathTemplate": "/api/diagnostics/interface/get_interface_names",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_interface_names"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_interface_names\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_interface_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_interface_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_interface_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_interface_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_interface_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_memory_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_memory_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_memory_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_memory_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_memory_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_ndp:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_ndp",
+          "pathTemplate": "/api/diagnostics/interface/get_ndp",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_ndp"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_ndp\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_netisr_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_netisr_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_netisr_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_netisr_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_netisr_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_pfsync_nodes:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_pfsync_nodes",
+          "pathTemplate": "/api/diagnostics/interface/get_pfsync_nodes",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_pfsync_nodes"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_pfsync_nodes\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_protocol_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_protocol_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_protocol_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_protocol_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_protocol_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_routes:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_routes",
+          "pathTemplate": "/api/diagnostics/interface/get_routes",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_routes"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_routes\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_socket_statistics:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_socket_statistics",
+          "pathTemplate": "/api/diagnostics/interface/get_socket_statistics",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_socket_statistics"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_socket_statistics\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:get_vip_status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "get_vip_status",
+          "pathTemplate": "/api/diagnostics/interface/get_vip_status",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "get_vip_status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"get_vip_status\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:search_arp:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "search_arp",
+          "pathTemplate": "/api/diagnostics/interface/search_arp",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "search_arp"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"search_arp\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:interface:search_ndp:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "interface",
+          "command": "search_ndp",
+          "pathTemplate": "/api/diagnostics/interface/search_ndp",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "interface",
+            "search_ndp"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "interface"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "InterfaceController.php",
+            "tableTitleRaw": "Resources (InterfaceController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"interface\",\"search_ndp\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (LvtemplateController.php)",
+      "controllerFile": "LvtemplateController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Lvtemplate.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/Lvtemplate.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "add_item",
+          "pathTemplate": "/api/diagnostics/lvtemplate/add_item",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"lvtemplate\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "del_item",
+          "pathTemplate": "/api/diagnostics/lvtemplate/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"lvtemplate\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/lvtemplate/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"lvtemplate\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "get_item",
+          "pathTemplate": "/api/diagnostics/lvtemplate/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"lvtemplate\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "search_item",
+          "pathTemplate": "/api/diagnostics/lvtemplate/search_item",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``GET,POST``\",\"diagnostics\",\"lvtemplate\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/lvtemplate/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"lvtemplate\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:lvtemplate:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "lvtemplate",
+          "command": "set_item",
+          "pathTemplate": "/api/diagnostics/lvtemplate/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "lvtemplate",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "lvtemplate"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LvtemplateController.php",
+            "tableTitleRaw": "Resources (LvtemplateController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"lvtemplate\",\"set_item\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (NetflowController.php)",
+      "controllerFile": "NetflowController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:cache_stats:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "cache_stats",
+          "pathTemplate": "/api/diagnostics/netflow/cache_stats",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "cache_stats"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"netflow\",\"cache_stats\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:getconfig:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "getconfig",
+          "pathTemplate": "/api/diagnostics/netflow/getconfig",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "getconfig"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"netflow\",\"getconfig\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:is_enabled:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "is_enabled",
+          "pathTemplate": "/api/diagnostics/netflow/is_enabled",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "is_enabled"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"netflow\",\"is_enabled\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "reconfigure",
+          "pathTemplate": "/api/diagnostics/netflow/reconfigure",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"netflow\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:setconfig:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "setconfig",
+          "pathTemplate": "/api/diagnostics/netflow/setconfig",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "setconfig"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"netflow\",\"setconfig\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:netflow:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "netflow",
+          "command": "status",
+          "pathTemplate": "/api/diagnostics/netflow/status",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "netflow",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "netflow"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetflowController.php",
+            "tableTitleRaw": "Resources (NetflowController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"netflow\",\"status\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (NetworkinsightController.php)",
+      "controllerFile": "NetworkinsightController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:export:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "export",
+          "pathTemplate": "/api/diagnostics/networkinsight/export/{provider?}/{from_date?}/{to_date?}/{resolution?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "export"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": false,
+              "rawToken": "$provider=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "from_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$from_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "to_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$to_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "resolution",
+              "location": "path",
+              "required": false,
+              "rawToken": "$resolution=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"export\",\"$provider=null,$from_date=null,$to_date=null,$resolution=null\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:get_interfaces:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "get_interfaces",
+          "pathTemplate": "/api/diagnostics/networkinsight/get_interfaces",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "get_interfaces"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"get_interfaces\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:get_metadata:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "get_metadata",
+          "pathTemplate": "/api/diagnostics/networkinsight/get_metadata",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "get_metadata"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"get_metadata\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:get_protocols:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "get_protocols",
+          "pathTemplate": "/api/diagnostics/networkinsight/get_protocols",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "get_protocols"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"get_protocols\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:get_services:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "get_services",
+          "pathTemplate": "/api/diagnostics/networkinsight/get_services",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "get_services"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"get_services\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:timeserie:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "timeserie",
+          "pathTemplate": "/api/diagnostics/networkinsight/timeserie/{provider?}/{measure?}/{from_date?}/{to_date?}/{resolution?}/{field?}/{emulation?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "timeserie"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": false,
+              "rawToken": "$provider=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "measure",
+              "location": "path",
+              "required": false,
+              "rawToken": "$measure=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "from_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$from_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "to_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$to_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "resolution",
+              "location": "path",
+              "required": false,
+              "rawToken": "$resolution=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "field",
+              "location": "path",
+              "required": false,
+              "rawToken": "$field=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "emulation",
+              "location": "path",
+              "required": false,
+              "rawToken": "$emulation=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"timeserie\",\"$provider=null,$measure=null,$from_date=null,$to_date=null,$resolution=null,$field=null,$emulation=null\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:networkinsight:top:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "networkinsight",
+          "command": "top",
+          "pathTemplate": "/api/diagnostics/networkinsight/top/{provider?}/{from_date?}/{to_date?}/{field?}/{measure?}/{max_hits?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "networkinsight",
+            "top"
+          ],
+          "pathParams": [
+            {
+              "name": "provider",
+              "location": "path",
+              "required": false,
+              "rawToken": "$provider=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "from_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$from_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "to_date",
+              "location": "path",
+              "required": false,
+              "rawToken": "$to_date=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "field",
+              "location": "path",
+              "required": false,
+              "rawToken": "$field=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "measure",
+              "location": "path",
+              "required": false,
+              "rawToken": "$measure=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "max_hits",
+              "location": "path",
+              "required": false,
+              "rawToken": "$max_hits=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "networkinsight"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NetworkinsightController.php",
+            "tableTitleRaw": "Resources (NetworkinsightController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"networkinsight\",\"top\",\"$provider=null,$from_date=null,$to_date=null,$field=null,$measure=null,$max_hits=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (PacketCaptureController.php)",
+      "controllerFile": "PacketCaptureController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `PacketCapture.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/PacketCapture.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:download:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "download",
+          "pathTemplate": "/api/diagnostics/packet_capture/download/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "download"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"packet_capture\",\"download\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/packet_capture/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"packet_capture\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:mac_info:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "mac_info",
+          "pathTemplate": "/api/diagnostics/packet_capture/mac_info/{macaddr}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "mac_info"
+          ],
+          "pathParams": [
+            {
+              "name": "macaddr",
+              "location": "path",
+              "required": true,
+              "rawToken": "$macaddr",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"packet_capture\",\"mac_info\",\"$macaddr\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:remove:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "remove",
+          "pathTemplate": "/api/diagnostics/packet_capture/remove/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "remove"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"packet_capture\",\"remove\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:search_jobs:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "search_jobs",
+          "pathTemplate": "/api/diagnostics/packet_capture/search_jobs",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "search_jobs"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"packet_capture\",\"search_jobs\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/packet_capture/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"packet_capture\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "start",
+          "pathTemplate": "/api/diagnostics/packet_capture/start/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "start"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"packet_capture\",\"start\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "stop",
+          "pathTemplate": "/api/diagnostics/packet_capture/stop/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "stop"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"packet_capture\",\"stop\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:packet_capture:view:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "packet_capture",
+          "command": "view",
+          "pathTemplate": "/api/diagnostics/packet_capture/view/{jobid}/{detail?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "packet_capture",
+            "view"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "detail",
+              "location": "path",
+              "required": false,
+              "rawToken": "$detail=normal",
+              "defaultValue": "normal",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "packet_capture"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PacketCaptureController.php",
+            "tableTitleRaw": "Resources (PacketCaptureController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"packet_capture\",\"view\",\"$jobid,$detail=normal\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (PingController.php)",
+      "controllerFile": "PingController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Ping.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/Ping.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/ping/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"ping\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:remove:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "remove",
+          "pathTemplate": "/api/diagnostics/ping/remove/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "remove"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"ping\",\"remove\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:search_jobs:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "search_jobs",
+          "pathTemplate": "/api/diagnostics/ping/search_jobs",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "search_jobs"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"ping\",\"search_jobs\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/ping/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"ping\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "start",
+          "pathTemplate": "/api/diagnostics/ping/start/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "start"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"ping\",\"start\",\"$jobid\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:ping:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "ping",
+          "command": "stop",
+          "pathTemplate": "/api/diagnostics/ping/stop/{jobid}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "ping",
+            "stop"
+          ],
+          "pathParams": [
+            {
+              "name": "jobid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$jobid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "ping"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PingController.php",
+            "tableTitleRaw": "Resources (PingController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"ping\",\"stop\",\"$jobid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (PortprobeController.php)",
+      "controllerFile": "PortprobeController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Portprobe.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/Portprobe.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:portprobe:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "portprobe",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/portprobe/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "portprobe",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "portprobe"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PortprobeController.php",
+            "tableTitleRaw": "Resources (PortprobeController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"portprobe\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:portprobe:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "portprobe",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/portprobe/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "portprobe",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "portprobe"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PortprobeController.php",
+            "tableTitleRaw": "Resources (PortprobeController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"portprobe\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SystemController.php)",
+      "controllerFile": "SystemController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:memory:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "memory",
+          "pathTemplate": "/api/diagnostics/system/memory",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "memory"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"memory\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_disk:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_disk",
+          "pathTemplate": "/api/diagnostics/system/system_disk",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_disk"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_disk\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_information:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_information",
+          "pathTemplate": "/api/diagnostics/system/system_information",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_information"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_information\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_mbuf:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_mbuf",
+          "pathTemplate": "/api/diagnostics/system/system_mbuf",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_mbuf"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_mbuf\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_resources:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_resources",
+          "pathTemplate": "/api/diagnostics/system/system_resources",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_resources"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_resources\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_swap:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_swap",
+          "pathTemplate": "/api/diagnostics/system/system_swap",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_swap"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_swap\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_temperature:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_temperature",
+          "pathTemplate": "/api/diagnostics/system/system_temperature",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_temperature"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_temperature\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:system:system_time:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "system",
+          "command": "system_time",
+          "pathTemplate": "/api/diagnostics/system/system_time",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "system",
+            "system_time"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "system"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemController.php",
+            "tableTitleRaw": "Resources (SystemController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"system\",\"system_time\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SystemhealthController.php)",
+      "controllerFile": "SystemhealthController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:systemhealth:export_as_c_s_v:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "systemhealth",
+          "command": "export_as_c_s_v",
+          "pathTemplate": "/api/diagnostics/systemhealth/export_as_c_s_v/{rrd?}/{detail?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "systemhealth",
+            "export_as_c_s_v"
+          ],
+          "pathParams": [
+            {
+              "name": "rrd",
+              "location": "path",
+              "required": false,
+              "rawToken": "$rrd=''",
+              "defaultValue": "''",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "detail",
+              "location": "path",
+              "required": false,
+              "rawToken": "$detail=-1",
+              "defaultValue": "-1",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "systemhealth"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemhealthController.php",
+            "tableTitleRaw": "Resources (SystemhealthController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"systemhealth\",\"export_as_c_s_v\",\"$rrd='',$detail=-1\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:systemhealth:get_interfaces:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "systemhealth",
+          "command": "get_interfaces",
+          "pathTemplate": "/api/diagnostics/systemhealth/get_interfaces",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "systemhealth",
+            "get_interfaces"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "systemhealth"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemhealthController.php",
+            "tableTitleRaw": "Resources (SystemhealthController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"systemhealth\",\"get_interfaces\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:systemhealth:get_rrd_list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "systemhealth",
+          "command": "get_rrd_list",
+          "pathTemplate": "/api/diagnostics/systemhealth/get_rrd_list",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "systemhealth",
+            "get_rrd_list"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "systemhealth"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemhealthController.php",
+            "tableTitleRaw": "Resources (SystemhealthController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"systemhealth\",\"get_rrd_list\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:systemhealth:get_system_health:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "systemhealth",
+          "command": "get_system_health",
+          "pathTemplate": "/api/diagnostics/systemhealth/get_system_health/{rrd?}/{detail?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "systemhealth",
+            "get_system_health"
+          ],
+          "pathParams": [
+            {
+              "name": "rrd",
+              "location": "path",
+              "required": false,
+              "rawToken": "$rrd=''",
+              "defaultValue": "''",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "detail",
+              "location": "path",
+              "required": false,
+              "rawToken": "$detail=-1",
+              "defaultValue": "-1",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "systemhealth"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SystemhealthController.php",
+            "tableTitleRaw": "Resources (SystemhealthController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"systemhealth\",\"get_system_health\",\"$rrd='',$detail=-1\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (TracerouteController.php)",
+      "controllerFile": "TracerouteController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Traceroute.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Diagnostics/Traceroute.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:traceroute:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "traceroute",
+          "command": "get",
+          "pathTemplate": "/api/diagnostics/traceroute/get",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "traceroute",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "traceroute"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TracerouteController.php",
+            "tableTitleRaw": "Resources (TracerouteController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"traceroute\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:traceroute:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "diagnostics",
+          "controller": "traceroute",
+          "command": "set",
+          "pathTemplate": "/api/diagnostics/traceroute/set",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "traceroute",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "traceroute"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TracerouteController.php",
+            "tableTitleRaw": "Resources (TracerouteController.php)",
+            "rowRaw": "\"``POST``\",\"diagnostics\",\"traceroute\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (TrafficController.php)",
+      "controllerFile": "TrafficController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/diagnostics.rst:diagnostics:traffic:_interface:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "traffic",
+          "command": "_interface",
+          "pathTemplate": "/api/diagnostics/traffic/_interface",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "traffic",
+            "_interface"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "traffic"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TrafficController.php",
+            "tableTitleRaw": "Resources (TrafficController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"traffic\",\"_interface\",\"\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:traffic:_top:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "traffic",
+          "command": "_top",
+          "pathTemplate": "/api/diagnostics/traffic/_top/{interfaces}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "traffic",
+            "_top"
+          ],
+          "pathParams": [
+            {
+              "name": "interfaces",
+              "location": "path",
+              "required": true,
+              "rawToken": "$interfaces",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "traffic"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TrafficController.php",
+            "tableTitleRaw": "Resources (TrafficController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"traffic\",\"_top\",\"$interfaces\""
+          }
+        },
+        {
+          "id": "core/diagnostics.rst:diagnostics:traffic:stream:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "diagnostics",
+          "controller": "traffic",
+          "command": "stream",
+          "pathTemplate": "/api/diagnostics/traffic/stream/{poll_interval?}",
+          "pathSegments": [
+            "api",
+            "diagnostics",
+            "traffic",
+            "stream"
+          ],
+          "pathParams": [
+            {
+              "name": "poll_interval",
+              "location": "path",
+              "required": false,
+              "rawToken": "$poll_interval=1",
+              "defaultValue": "1",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Diagnostics",
+            "diagnostics",
+            "traffic"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "diagnostics.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/diagnostics.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TrafficController.php",
+            "tableTitleRaw": "Resources (TrafficController.php)",
+            "rowRaw": "\"``GET``\",\"diagnostics\",\"traffic\",\"stream\",\"$poll_interval=1\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

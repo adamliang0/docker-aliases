@@ -1,0 +1,3964 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "postfix.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Postfix",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AddressController.php)",
+      "controllerFile": "AddressController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Address.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Address.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:address:add_address:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "add_address",
+          "pathTemplate": "/api/postfix/address/add_address",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "add_address"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"address\",\"add_address\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:del_address:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "del_address",
+          "pathTemplate": "/api/postfix/address/del_address/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "del_address"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"address\",\"del_address\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "get",
+          "pathTemplate": "/api/postfix/address/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"address\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:get_address:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "get_address",
+          "pathTemplate": "/api/postfix/address/get_address/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "get_address"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"address\",\"get_address\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:search_address:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "search_address",
+          "pathTemplate": "/api/postfix/address/search_address",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "search_address"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"address\",\"search_address\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "set",
+          "pathTemplate": "/api/postfix/address/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"address\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:set_address:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "set_address",
+          "pathTemplate": "/api/postfix/address/set_address/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "set_address"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"address\",\"set_address\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:address:toggle_address:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "address",
+          "command": "toggle_address",
+          "pathTemplate": "/api/postfix/address/toggle_address/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "address",
+            "toggle_address"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "address"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AddressController.php",
+            "tableTitleRaw": "Resources (AddressController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"address\",\"toggle_address\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AntispamController.php)",
+      "controllerFile": "AntispamController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Antispam.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Antispam.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:antispam:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "antispam",
+          "command": "get",
+          "pathTemplate": "/api/postfix/antispam/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "antispam",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "antispam"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AntispamController.php",
+            "tableTitleRaw": "Resources (AntispamController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"antispam\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:antispam:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "antispam",
+          "command": "set",
+          "pathTemplate": "/api/postfix/antispam/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "antispam",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "antispam"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AntispamController.php",
+            "tableTitleRaw": "Resources (AntispamController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"antispam\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (DomainController.php)",
+      "controllerFile": "DomainController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Domain.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Domain.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:domain:add_domain:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "add_domain",
+          "pathTemplate": "/api/postfix/domain/add_domain",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "add_domain"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"domain\",\"add_domain\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:del_domain:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "del_domain",
+          "pathTemplate": "/api/postfix/domain/del_domain/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "del_domain"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"domain\",\"del_domain\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "get",
+          "pathTemplate": "/api/postfix/domain/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"domain\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:get_domain:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "get_domain",
+          "pathTemplate": "/api/postfix/domain/get_domain/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "get_domain"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"domain\",\"get_domain\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:search_domain:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "search_domain",
+          "pathTemplate": "/api/postfix/domain/search_domain",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "search_domain"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"domain\",\"search_domain\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "set",
+          "pathTemplate": "/api/postfix/domain/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"domain\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:set_domain:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "set_domain",
+          "pathTemplate": "/api/postfix/domain/set_domain/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "set_domain"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"domain\",\"set_domain\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:domain:toggle_domain:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "domain",
+          "command": "toggle_domain",
+          "pathTemplate": "/api/postfix/domain/toggle_domain/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "domain",
+            "toggle_domain"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "domain"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DomainController.php",
+            "tableTitleRaw": "Resources (DomainController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"domain\",\"toggle_domain\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/postfix/general/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/postfix/general/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (HeaderchecksController.php)",
+      "controllerFile": "HeaderchecksController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Headerchecks.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Headerchecks.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:add_headercheck:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "add_headercheck",
+          "pathTemplate": "/api/postfix/headerchecks/add_headercheck",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "add_headercheck"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"headerchecks\",\"add_headercheck\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:del_headercheck:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "del_headercheck",
+          "pathTemplate": "/api/postfix/headerchecks/del_headercheck/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "del_headercheck"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"headerchecks\",\"del_headercheck\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "get",
+          "pathTemplate": "/api/postfix/headerchecks/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"headerchecks\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:get_headercheck:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "get_headercheck",
+          "pathTemplate": "/api/postfix/headerchecks/get_headercheck/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "get_headercheck"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"headerchecks\",\"get_headercheck\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:search_headerchecks:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "search_headerchecks",
+          "pathTemplate": "/api/postfix/headerchecks/search_headerchecks",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "search_headerchecks"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"headerchecks\",\"search_headerchecks\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "set",
+          "pathTemplate": "/api/postfix/headerchecks/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"headerchecks\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:set_headercheck:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "set_headercheck",
+          "pathTemplate": "/api/postfix/headerchecks/set_headercheck/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "set_headercheck"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"headerchecks\",\"set_headercheck\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:headerchecks:toggle_headercheck:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "headerchecks",
+          "command": "toggle_headercheck",
+          "pathTemplate": "/api/postfix/headerchecks/toggle_headercheck/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "headerchecks",
+            "toggle_headercheck"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "headerchecks"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "HeaderchecksController.php",
+            "tableTitleRaw": "Resources (HeaderchecksController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"headerchecks\",\"toggle_headercheck\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RecipientController.php)",
+      "controllerFile": "RecipientController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Recipient.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Recipient.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:add_recipient:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "add_recipient",
+          "pathTemplate": "/api/postfix/recipient/add_recipient",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "add_recipient"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipient\",\"add_recipient\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:del_recipient:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "del_recipient",
+          "pathTemplate": "/api/postfix/recipient/del_recipient/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "del_recipient"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipient\",\"del_recipient\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "get",
+          "pathTemplate": "/api/postfix/recipient/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"recipient\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:get_recipient:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "get_recipient",
+          "pathTemplate": "/api/postfix/recipient/get_recipient/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "get_recipient"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"recipient\",\"get_recipient\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:search_recipient:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "search_recipient",
+          "pathTemplate": "/api/postfix/recipient/search_recipient",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "search_recipient"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"recipient\",\"search_recipient\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "set",
+          "pathTemplate": "/api/postfix/recipient/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipient\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:set_recipient:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "set_recipient",
+          "pathTemplate": "/api/postfix/recipient/set_recipient/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "set_recipient"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipient\",\"set_recipient\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipient:toggle_recipient:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipient",
+          "command": "toggle_recipient",
+          "pathTemplate": "/api/postfix/recipient/toggle_recipient/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipient",
+            "toggle_recipient"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipient"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientController.php",
+            "tableTitleRaw": "Resources (RecipientController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipient\",\"toggle_recipient\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RecipientbccController.php)",
+      "controllerFile": "RecipientbccController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Recipientbcc.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Recipientbcc.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:add_recipientbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "add_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/add_recipientbcc",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "add_recipientbcc"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipientbcc\",\"add_recipientbcc\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:del_recipientbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "del_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/del_recipientbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "del_recipientbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipientbcc\",\"del_recipientbcc\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "get",
+          "pathTemplate": "/api/postfix/recipientbcc/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"recipientbcc\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:get_recipientbcc:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "get_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/get_recipientbcc/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "get_recipientbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"recipientbcc\",\"get_recipientbcc\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:search_recipientbcc:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "search_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/search_recipientbcc",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "search_recipientbcc"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"recipientbcc\",\"search_recipientbcc\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "set",
+          "pathTemplate": "/api/postfix/recipientbcc/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipientbcc\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:set_recipientbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "set_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/set_recipientbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "set_recipientbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipientbcc\",\"set_recipientbcc\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:recipientbcc:toggle_recipientbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "recipientbcc",
+          "command": "toggle_recipientbcc",
+          "pathTemplate": "/api/postfix/recipientbcc/toggle_recipientbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "recipientbcc",
+            "toggle_recipientbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "recipientbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RecipientbccController.php",
+            "tableTitleRaw": "Resources (RecipientbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"recipientbcc\",\"toggle_recipientbcc\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SenderController.php)",
+      "controllerFile": "SenderController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Sender.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Sender.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:sender:add_sender:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "add_sender",
+          "pathTemplate": "/api/postfix/sender/add_sender",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "add_sender"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sender\",\"add_sender\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:del_sender:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "del_sender",
+          "pathTemplate": "/api/postfix/sender/del_sender/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "del_sender"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sender\",\"del_sender\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "get",
+          "pathTemplate": "/api/postfix/sender/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"sender\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:get_sender:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "get_sender",
+          "pathTemplate": "/api/postfix/sender/get_sender/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "get_sender"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"sender\",\"get_sender\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:search_sender:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "search_sender",
+          "pathTemplate": "/api/postfix/sender/search_sender",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "search_sender"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"sender\",\"search_sender\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "set",
+          "pathTemplate": "/api/postfix/sender/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sender\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:set_sender:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "set_sender",
+          "pathTemplate": "/api/postfix/sender/set_sender/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "set_sender"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sender\",\"set_sender\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sender:toggle_sender:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sender",
+          "command": "toggle_sender",
+          "pathTemplate": "/api/postfix/sender/toggle_sender/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sender",
+            "toggle_sender"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sender"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderController.php",
+            "tableTitleRaw": "Resources (SenderController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sender\",\"toggle_sender\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SenderbccController.php)",
+      "controllerFile": "SenderbccController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Senderbcc.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Senderbcc.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:add_senderbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "add_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/add_senderbcc",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "add_senderbcc"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"senderbcc\",\"add_senderbcc\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:del_senderbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "del_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/del_senderbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "del_senderbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"senderbcc\",\"del_senderbcc\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "get",
+          "pathTemplate": "/api/postfix/senderbcc/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"senderbcc\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:get_senderbcc:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "get_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/get_senderbcc/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "get_senderbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"senderbcc\",\"get_senderbcc\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:search_senderbcc:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "search_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/search_senderbcc",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "search_senderbcc"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"senderbcc\",\"search_senderbcc\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "set",
+          "pathTemplate": "/api/postfix/senderbcc/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"senderbcc\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:set_senderbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "set_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/set_senderbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "set_senderbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"senderbcc\",\"set_senderbcc\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:senderbcc:toggle_senderbcc:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "senderbcc",
+          "command": "toggle_senderbcc",
+          "pathTemplate": "/api/postfix/senderbcc/toggle_senderbcc/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "senderbcc",
+            "toggle_senderbcc"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "senderbcc"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SenderbccController.php",
+            "tableTitleRaw": "Resources (SenderbccController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"senderbcc\",\"toggle_senderbcc\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SendercanonicalController.php)",
+      "controllerFile": "SendercanonicalController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Sendercanonical.xml <https://github.com/opnsense/plugins/blob/master/mail/postfix/src/opnsense/mvc/app/models/OPNsense/Postfix/Sendercanonical.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:add_sendercanonical:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "add_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/add_sendercanonical",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "add_sendercanonical"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sendercanonical\",\"add_sendercanonical\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:del_sendercanonical:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "del_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/del_sendercanonical/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "del_sendercanonical"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sendercanonical\",\"del_sendercanonical\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "get",
+          "pathTemplate": "/api/postfix/sendercanonical/get",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"sendercanonical\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:get_sendercanonical:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "get_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/get_sendercanonical/{uuid?}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "get_sendercanonical"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"sendercanonical\",\"get_sendercanonical\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:search_sendercanonical:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "search_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/search_sendercanonical",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "search_sendercanonical"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``GET,POST``\",\"postfix\",\"sendercanonical\",\"search_sendercanonical\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "set",
+          "pathTemplate": "/api/postfix/sendercanonical/set",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sendercanonical\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:set_sendercanonical:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "set_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/set_sendercanonical/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "set_sendercanonical"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sendercanonical\",\"set_sendercanonical\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:sendercanonical:toggle_sendercanonical:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "sendercanonical",
+          "command": "toggle_sendercanonical",
+          "pathTemplate": "/api/postfix/sendercanonical/toggle_sendercanonical/{uuid}",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "sendercanonical",
+            "toggle_sendercanonical"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "sendercanonical"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SendercanonicalController.php",
+            "tableTitleRaw": "Resources (SendercanonicalController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"sendercanonical\",\"toggle_sendercanonical\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/postfix.rst:postfix:service:checkrspamd:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "checkrspamd",
+          "pathTemplate": "/api/postfix/service/checkrspamd",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "checkrspamd"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"service\",\"checkrspamd\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/postfix/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/postfix/service/restart",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/postfix/service/start",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/postfix/service/status",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"postfix\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/postfix.rst:postfix:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "postfix",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/postfix/service/stop",
+          "pathSegments": [
+            "api",
+            "postfix",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Postfix",
+            "postfix",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "postfix.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/postfix.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"postfix\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

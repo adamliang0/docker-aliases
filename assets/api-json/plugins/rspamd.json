@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "rspamd.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Rspamd",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/rspamd.rst:rspamd:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "rspamd",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/rspamd/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"rspamd\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/rspamd.rst:rspamd:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "rspamd",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/rspamd/service/restart",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"rspamd\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/rspamd.rst:rspamd:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "rspamd",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/rspamd/service/start",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"rspamd\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/rspamd.rst:rspamd:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "rspamd",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/rspamd/service/status",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"rspamd\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/rspamd.rst:rspamd:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "rspamd",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/rspamd/service/stop",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"rspamd\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RSpamd.xml <https://github.com/opnsense/plugins/blob/master/mail/rspamd/src/opnsense/mvc/app/models/OPNsense/Rspamd/RSpamd.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/rspamd.rst:rspamd:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "rspamd",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/rspamd/settings/get",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"rspamd\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/rspamd.rst:rspamd:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "rspamd",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/rspamd/settings/set",
+          "pathSegments": [
+            "api",
+            "rspamd",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Rspamd",
+            "rspamd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "rspamd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/rspamd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"rspamd\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

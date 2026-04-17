@@ -1,0 +1,5290 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "firewall.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Firewall",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+      "controllerFile": "AliasController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Alias.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Firewall/Alias.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:alias:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "add_item",
+          "pathTemplate": "/api/firewall/alias/add_item",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "del_item",
+          "pathTemplate": "/api/firewall/alias/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:export:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "export",
+          "pathTemplate": "/api/firewall/alias/export",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "export"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"alias\",\"export\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "get",
+          "pathTemplate": "/api/firewall/alias/get",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:get_alias_u_u_i_d:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "get_alias_u_u_i_d",
+          "pathTemplate": "/api/firewall/alias/get_alias_u_u_i_d/{name}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "get_alias_u_u_i_d"
+          ],
+          "pathParams": [
+            {
+              "name": "name",
+              "location": "path",
+              "required": true,
+              "rawToken": "$name",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"get_alias_u_u_i_d\",\"$name\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:get_geo_i_p:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "get_geo_i_p",
+          "pathTemplate": "/api/firewall/alias/get_geo_i_p",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "get_geo_i_p"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"get_geo_i_p\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "get_item",
+          "pathTemplate": "/api/firewall/alias/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:get_table_size:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "get_table_size",
+          "pathTemplate": "/api/firewall/alias/get_table_size",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "get_table_size"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"get_table_size\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:import:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "import",
+          "pathTemplate": "/api/firewall/alias/import",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "import"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"import\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:list_categories:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "list_categories",
+          "pathTemplate": "/api/firewall/alias/list_categories",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "list_categories"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"list_categories\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:list_countries:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "list_countries",
+          "pathTemplate": "/api/firewall/alias/list_countries",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "list_countries"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"list_countries\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:list_network_aliases:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "list_network_aliases",
+          "pathTemplate": "/api/firewall/alias/list_network_aliases",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "list_network_aliases"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"list_network_aliases\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:list_user_groups:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "list_user_groups",
+          "pathTemplate": "/api/firewall/alias/list_user_groups",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "list_user_groups"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias\",\"list_user_groups\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "reconfigure",
+          "pathTemplate": "/api/firewall/alias/reconfigure",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "search_item",
+          "pathTemplate": "/api/firewall/alias/search_item",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"alias\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "set",
+          "pathTemplate": "/api/firewall/alias/set",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "set_item",
+          "pathTemplate": "/api/firewall/alias/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias",
+          "command": "toggle_item",
+          "pathTemplate": "/api/firewall/alias/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasController.php",
+            "tableTitleRaw": "Resources (AliasController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+      "controllerFile": "AliasUtilController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:alias_util:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "add",
+          "pathTemplate": "/api/firewall/alias_util/add/{alias}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "add"
+          ],
+          "pathParams": [
+            {
+              "name": "alias",
+              "location": "path",
+              "required": true,
+              "rawToken": "$alias",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias_util\",\"add\",\"$alias\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:aliases:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "aliases",
+          "pathTemplate": "/api/firewall/alias_util/aliases",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "aliases"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias_util\",\"aliases\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:delete:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "delete",
+          "pathTemplate": "/api/firewall/alias_util/delete/{alias}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "delete"
+          ],
+          "pathParams": [
+            {
+              "name": "alias",
+              "location": "path",
+              "required": true,
+              "rawToken": "$alias",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias_util\",\"delete\",\"$alias\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:find_references:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "find_references",
+          "pathTemplate": "/api/firewall/alias_util/find_references",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "find_references"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias_util\",\"find_references\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:flush:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "flush",
+          "pathTemplate": "/api/firewall/alias_util/flush/{alias}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "flush"
+          ],
+          "pathParams": [
+            {
+              "name": "alias",
+              "location": "path",
+              "required": true,
+              "rawToken": "$alias",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"alias_util\",\"flush\",\"$alias\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "list",
+          "pathTemplate": "/api/firewall/alias_util/list/{alias}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "list"
+          ],
+          "pathParams": [
+            {
+              "name": "alias",
+              "location": "path",
+              "required": true,
+              "rawToken": "$alias",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias_util\",\"list\",\"$alias\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:alias_util:update_bogons:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "alias_util",
+          "command": "update_bogons",
+          "pathTemplate": "/api/firewall/alias_util/update_bogons",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "alias_util",
+            "update_bogons"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "alias_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AliasUtilController.php",
+            "tableTitleRaw": "Resources (AliasUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"alias_util\",\"update_bogons\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+      "controllerFile": "CategoryController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Category.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Firewall/Category.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:category:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "add_item",
+          "pathTemplate": "/api/firewall/category/add_item",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"category\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "del_item",
+          "pathTemplate": "/api/firewall/category/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"category\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "get",
+          "pathTemplate": "/api/firewall/category/get",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"category\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "get_item",
+          "pathTemplate": "/api/firewall/category/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"category\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "search_item",
+          "pathTemplate": "/api/firewall/category/search_item/{add_empty?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "search_item"
+          ],
+          "pathParams": [
+            {
+              "name": "add_empty",
+              "location": "path",
+              "required": false,
+              "rawToken": "$add_empty=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"category\",\"search_item\",\"$add_empty=0\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "set",
+          "pathTemplate": "/api/firewall/category/set",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"category\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:category:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "category",
+          "command": "set_item",
+          "pathTemplate": "/api/firewall/category/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "category",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "category"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CategoryController.php",
+            "tableTitleRaw": "Resources (CategoryController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"category\",\"set_item\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+      "controllerFile": "DNatController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `DNat.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Firewall/DNat.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:d_nat:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "add_rule",
+          "pathTemplate": "/api/firewall/d_nat/add_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"d_nat\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "del_rule",
+          "pathTemplate": "/api/firewall/d_nat/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"d_nat\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "get_rule",
+          "pathTemplate": "/api/firewall/d_nat/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"d_nat\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:move_rule_before:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "move_rule_before",
+          "pathTemplate": "/api/firewall/d_nat/move_rule_before/{selected_uuid}/{target_uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "move_rule_before"
+          ],
+          "pathParams": [
+            {
+              "name": "selected_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$selected_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "target_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$target_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"d_nat\",\"move_rule_before\",\"$selected_uuid,$target_uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:search_rule:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "search_rule",
+          "pathTemplate": "/api/firewall/d_nat/search_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "search_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"d_nat\",\"search_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "set_rule",
+          "pathTemplate": "/api/firewall/d_nat/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"d_nat\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/firewall/d_nat/toggle_rule/{uuid}/{disabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "disabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$disabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"d_nat\",\"toggle_rule\",\"$uuid,$disabled=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:d_nat:toggle_rule_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "d_nat",
+          "command": "toggle_rule_log",
+          "pathTemplate": "/api/firewall/d_nat/toggle_rule_log/{uuid}/{log}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "d_nat",
+            "toggle_rule_log"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "log",
+              "location": "path",
+              "required": true,
+              "rawToken": "$log",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "d_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "DNatController.php",
+            "tableTitleRaw": "Resources (DNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"d_nat\",\"toggle_rule_log\",\"$uuid,$log\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Abstract",
+      "callable": false,
+      "titleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+      "controllerFile": "FilterBaseController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Filter.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Firewall/Filter.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:filter_base:apply:POST",
+          "callable": false,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "apply",
+          "pathTemplate": "/api/firewall/filter_base/apply/{rollback_revision?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "apply"
+          ],
+          "pathParams": [
+            {
+              "name": "rollback_revision",
+              "location": "path",
+              "required": false,
+              "rawToken": "$rollback_revision=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter_base\",\"apply\",\"$rollback_revision=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:cancel_rollback:POST",
+          "callable": false,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "cancel_rollback",
+          "pathTemplate": "/api/firewall/filter_base/cancel_rollback/{rollback_revision}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "cancel_rollback"
+          ],
+          "pathParams": [
+            {
+              "name": "rollback_revision",
+              "location": "path",
+              "required": true,
+              "rawToken": "$rollback_revision",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter_base\",\"cancel_rollback\",\"$rollback_revision\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:get:GET",
+          "callable": false,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "get",
+          "pathTemplate": "/api/firewall/filter_base/get",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter_base\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:list_categories:GET",
+          "callable": false,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "list_categories",
+          "pathTemplate": "/api/firewall/filter_base/list_categories",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "list_categories"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter_base\",\"list_categories\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:list_network_select_options:GET",
+          "callable": false,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "list_network_select_options",
+          "pathTemplate": "/api/firewall/filter_base/list_network_select_options",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "list_network_select_options"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter_base\",\"list_network_select_options\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:list_port_select_options:GET",
+          "callable": false,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "list_port_select_options",
+          "pathTemplate": "/api/firewall/filter_base/list_port_select_options",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "list_port_select_options"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter_base\",\"list_port_select_options\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:revert:POST",
+          "callable": false,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "revert",
+          "pathTemplate": "/api/firewall/filter_base/revert/{revision}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "revert"
+          ],
+          "pathParams": [
+            {
+              "name": "revision",
+              "location": "path",
+              "required": true,
+              "rawToken": "$revision",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter_base\",\"revert\",\"$revision\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:savepoint:POST",
+          "callable": false,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "savepoint",
+          "pathTemplate": "/api/firewall/filter_base/savepoint",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "savepoint"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter_base\",\"savepoint\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter_base:set:POST",
+          "callable": false,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter_base",
+          "command": "set",
+          "pathTemplate": "/api/firewall/filter_base/set",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_base",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_base"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "FilterBaseController.php",
+            "tableTitleRaw": "Abstract [non-callable] (FilterBaseController.php)",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter_base\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+      "controllerFile": "FilterController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:filter:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "add_rule",
+          "pathTemplate": "/api/firewall/filter/add_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "del_rule",
+          "pathTemplate": "/api/firewall/filter/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:download_rules:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "download_rules",
+          "pathTemplate": "/api/firewall/filter/download_rules",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "download_rules"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter\",\"download_rules\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:flush_inspect_cache:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "flush_inspect_cache",
+          "pathTemplate": "/api/firewall/filter/flush_inspect_cache",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "flush_inspect_cache"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"flush_inspect_cache\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:get_interface_list:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "get_interface_list",
+          "pathTemplate": "/api/firewall/filter/get_interface_list",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "get_interface_list"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter\",\"get_interface_list\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "get_rule",
+          "pathTemplate": "/api/firewall/filter/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:move_rule_before:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "move_rule_before",
+          "pathTemplate": "/api/firewall/filter/move_rule_before/{selected_uuid}/{target_uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "move_rule_before"
+          ],
+          "pathParams": [
+            {
+              "name": "selected_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$selected_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "target_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$target_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"move_rule_before\",\"$selected_uuid,$target_uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:search_rule:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "search_rule",
+          "pathTemplate": "/api/firewall/filter/search_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "search_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"filter\",\"search_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "set_rule",
+          "pathTemplate": "/api/firewall/filter/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/firewall/filter/toggle_rule/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"toggle_rule\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:toggle_rule_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "toggle_rule_log",
+          "pathTemplate": "/api/firewall/filter/toggle_rule_log/{uuid}/{log}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "toggle_rule_log"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "log",
+              "location": "path",
+              "required": true,
+              "rawToken": "$log",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter\",\"toggle_rule_log\",\"$uuid,$log\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:filter:upload_rules:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "filter",
+          "command": "upload_rules",
+          "pathTemplate": "/api/firewall/filter/upload_rules",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter",
+            "upload_rules"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterController.php",
+            "tableTitleRaw": "Resources (FilterController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"filter\",\"upload_rules\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (FilterUtilController.php)  -- extends : ApiControllerBase",
+      "controllerFile": "FilterUtilController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:filter_util:rule_stats:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "filter_util",
+          "command": "rule_stats",
+          "pathTemplate": "/api/firewall/filter_util/rule_stats",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "filter_util",
+            "rule_stats"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "filter_util"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "FilterUtilController.php",
+            "tableTitleRaw": "Resources (FilterUtilController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"filter_util\",\"rule_stats\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+      "controllerFile": "GroupController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Group.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Firewall/Group.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:group:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "add_item",
+          "pathTemplate": "/api/firewall/group/add_item",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"group\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "del_item",
+          "pathTemplate": "/api/firewall/group/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"group\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "get",
+          "pathTemplate": "/api/firewall/group/get",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"group\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "get_item",
+          "pathTemplate": "/api/firewall/group/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"group\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "reconfigure",
+          "pathTemplate": "/api/firewall/group/reconfigure",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"group\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "search_item",
+          "pathTemplate": "/api/firewall/group/search_item",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"group\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "set",
+          "pathTemplate": "/api/firewall/group/set",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"group\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:group:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "group",
+          "command": "set_item",
+          "pathTemplate": "/api/firewall/group/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "group",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "group"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GroupController.php",
+            "tableTitleRaw": "Resources (GroupController.php)  -- extends : ApiMutableModelControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"group\",\"set_item\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (MigrationController.php)  -- extends : ApiControllerBase",
+      "controllerFile": "MigrationController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:migration:download_rules:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "migration",
+          "command": "download_rules",
+          "pathTemplate": "/api/firewall/migration/download_rules",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "migration",
+            "download_rules"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "migration"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "MigrationController.php",
+            "tableTitleRaw": "Resources (MigrationController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``GET``\",\"firewall\",\"migration\",\"download_rules\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:migration:flush:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "migration",
+          "command": "flush",
+          "pathTemplate": "/api/firewall/migration/flush",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "migration",
+            "flush"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "migration"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "MigrationController.php",
+            "tableTitleRaw": "Resources (MigrationController.php)  -- extends : ApiControllerBase",
+            "rowRaw": "\"``POST``\",\"firewall\",\"migration\",\"flush\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+      "controllerFile": "NptController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:npt:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "add_rule",
+          "pathTemplate": "/api/firewall/npt/add_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"npt\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "del_rule",
+          "pathTemplate": "/api/firewall/npt/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"npt\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "get_rule",
+          "pathTemplate": "/api/firewall/npt/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"npt\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:move_rule_before:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "move_rule_before",
+          "pathTemplate": "/api/firewall/npt/move_rule_before/{selected_uuid}/{target_uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "move_rule_before"
+          ],
+          "pathParams": [
+            {
+              "name": "selected_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$selected_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "target_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$target_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"npt\",\"move_rule_before\",\"$selected_uuid,$target_uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:search_rule:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "search_rule",
+          "pathTemplate": "/api/firewall/npt/search_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "search_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"npt\",\"search_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "set_rule",
+          "pathTemplate": "/api/firewall/npt/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"npt\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/firewall/npt/toggle_rule/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"npt\",\"toggle_rule\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:npt:toggle_rule_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "npt",
+          "command": "toggle_rule_log",
+          "pathTemplate": "/api/firewall/npt/toggle_rule_log/{uuid}/{log}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "npt",
+            "toggle_rule_log"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "log",
+              "location": "path",
+              "required": true,
+              "rawToken": "$log",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "npt"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "NptController.php",
+            "tableTitleRaw": "Resources (NptController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"npt\",\"toggle_rule_log\",\"$uuid,$log\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+      "controllerFile": "OneToOneController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "add_rule",
+          "pathTemplate": "/api/firewall/one_to_one/add_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"one_to_one\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "del_rule",
+          "pathTemplate": "/api/firewall/one_to_one/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"one_to_one\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "get_rule",
+          "pathTemplate": "/api/firewall/one_to_one/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"one_to_one\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:move_rule_before:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "move_rule_before",
+          "pathTemplate": "/api/firewall/one_to_one/move_rule_before/{selected_uuid}/{target_uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "move_rule_before"
+          ],
+          "pathParams": [
+            {
+              "name": "selected_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$selected_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "target_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$target_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"one_to_one\",\"move_rule_before\",\"$selected_uuid,$target_uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:search_rule:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "search_rule",
+          "pathTemplate": "/api/firewall/one_to_one/search_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "search_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"one_to_one\",\"search_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "set_rule",
+          "pathTemplate": "/api/firewall/one_to_one/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"one_to_one\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/firewall/one_to_one/toggle_rule/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"one_to_one\",\"toggle_rule\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:one_to_one:toggle_rule_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "one_to_one",
+          "command": "toggle_rule_log",
+          "pathTemplate": "/api/firewall/one_to_one/toggle_rule_log/{uuid}/{log}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "one_to_one",
+            "toggle_rule_log"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "log",
+              "location": "path",
+              "required": true,
+              "rawToken": "$log",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "one_to_one"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "OneToOneController.php",
+            "tableTitleRaw": "Resources (OneToOneController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"one_to_one\",\"toggle_rule_log\",\"$uuid,$log\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+      "controllerFile": "SourceNatController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/firewall.rst:firewall:source_nat:add_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "add_rule",
+          "pathTemplate": "/api/firewall/source_nat/add_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "add_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"source_nat\",\"add_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:del_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "del_rule",
+          "pathTemplate": "/api/firewall/source_nat/del_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "del_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"source_nat\",\"del_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:get_rule:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "get_rule",
+          "pathTemplate": "/api/firewall/source_nat/get_rule/{uuid?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "get_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"source_nat\",\"get_rule\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:move_rule_before:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "move_rule_before",
+          "pathTemplate": "/api/firewall/source_nat/move_rule_before/{selected_uuid}/{target_uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "move_rule_before"
+          ],
+          "pathParams": [
+            {
+              "name": "selected_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$selected_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "target_uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$target_uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"source_nat\",\"move_rule_before\",\"$selected_uuid,$target_uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:search_rule:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "search_rule",
+          "pathTemplate": "/api/firewall/source_nat/search_rule",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "search_rule"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET,POST``\",\"firewall\",\"source_nat\",\"search_rule\",\"\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:set_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "set_rule",
+          "pathTemplate": "/api/firewall/source_nat/set_rule/{uuid}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "set_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"source_nat\",\"set_rule\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:toggle_rule:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "toggle_rule",
+          "pathTemplate": "/api/firewall/source_nat/toggle_rule/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "toggle_rule"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``POST``\",\"firewall\",\"source_nat\",\"toggle_rule\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/firewall.rst:firewall:source_nat:toggle_rule_log:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "firewall",
+          "controller": "source_nat",
+          "command": "toggle_rule_log",
+          "pathTemplate": "/api/firewall/source_nat/toggle_rule_log/{uuid}/{log}",
+          "pathSegments": [
+            "api",
+            "firewall",
+            "source_nat",
+            "toggle_rule_log"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "log",
+              "location": "path",
+              "required": true,
+              "rawToken": "$log",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Firewall",
+            "firewall",
+            "source_nat"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "firewall.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/firewall.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SourceNatController.php",
+            "tableTitleRaw": "Resources (SourceNatController.php)  -- extends : FilterBaseController",
+            "rowRaw": "\"``GET``\",\"firewall\",\"source_nat\",\"toggle_rule_log\",\"$uuid,$log\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

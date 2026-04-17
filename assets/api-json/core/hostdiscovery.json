@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "hostdiscovery.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Hostdiscovery",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/hostdiscovery/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hostdiscovery\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/hostdiscovery/service/restart",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hostdiscovery\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "search",
+          "pathTemplate": "/api/hostdiscovery/service/search",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"hostdiscovery\",\"service\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/hostdiscovery/service/start",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hostdiscovery\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/hostdiscovery/service/status",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"hostdiscovery\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hostdiscovery",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/hostdiscovery/service/stop",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hostdiscovery\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Hostwatch.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Hostdiscovery/Hostwatch.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hostdiscovery",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/hostdiscovery/settings/get",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"hostdiscovery\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/hostdiscovery.rst:hostdiscovery:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hostdiscovery",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/hostdiscovery/settings/set",
+          "pathSegments": [
+            "api",
+            "hostdiscovery",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Hostdiscovery",
+            "hostdiscovery",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "hostdiscovery.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/hostdiscovery.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"hostdiscovery\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

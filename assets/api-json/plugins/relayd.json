@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "relayd.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Relayd",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/relayd.rst:relayd:service:configtest:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "configtest",
+          "pathTemplate": "/api/relayd/service/configtest",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "configtest"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"service\",\"configtest\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/relayd/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/relayd/service/restart",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/relayd/service/start",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/relayd/service/status",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"relayd\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/relayd/service/stop",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Relayd.xml <https://github.com/opnsense/plugins/blob/master/net/relayd/src/opnsense/mvc/app/models/OPNsense/Relayd/Relayd.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/relayd.rst:relayd:settings:del:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "del",
+          "pathTemplate": "/api/relayd/settings/del/{nodeType?}/{uuid?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": false,
+              "rawToken": "$nodeType=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"relayd\",\"settings\",\"del\",\"$nodeType=null,$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:settings:dirty:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "dirty",
+          "pathTemplate": "/api/relayd/settings/dirty",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "dirty"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"relayd\",\"settings\",\"dirty\",\"\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/relayd/settings/get/{nodeType?}/{uuid?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": false,
+              "rawToken": "$nodeType=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"relayd\",\"settings\",\"get\",\"$nodeType=null,$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:settings:search:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "search",
+          "pathTemplate": "/api/relayd/settings/search/{nodeType?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "search"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": false,
+              "rawToken": "$nodeType=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"settings\",\"search\",\"$nodeType=null\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/relayd/settings/set/{nodeType?}/{uuid?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": false,
+              "rawToken": "$nodeType=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"settings\",\"set\",\"$nodeType=null,$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:settings:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "settings",
+          "command": "toggle",
+          "pathTemplate": "/api/relayd/settings/toggle/{nodeType}/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "settings",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": true,
+              "rawToken": "$nodeType",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"settings\",\"toggle\",\"$nodeType,$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (StatusController.php)",
+      "controllerFile": "StatusController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/relayd.rst:relayd:status:sum:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "relayd",
+          "controller": "status",
+          "command": "sum",
+          "pathTemplate": "/api/relayd/status/sum/{wait?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "status",
+            "sum"
+          ],
+          "pathParams": [
+            {
+              "name": "wait",
+              "location": "path",
+              "required": false,
+              "rawToken": "$wait=0",
+              "defaultValue": "0",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"relayd\",\"status\",\"sum\",\"$wait=0\""
+          }
+        },
+        {
+          "id": "plugins/relayd.rst:relayd:status:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "relayd",
+          "controller": "status",
+          "command": "toggle",
+          "pathTemplate": "/api/relayd/status/toggle/{nodeType?}/{id?}/{action?}",
+          "pathSegments": [
+            "api",
+            "relayd",
+            "status",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "nodeType",
+              "location": "path",
+              "required": false,
+              "rawToken": "$nodeType=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "id",
+              "location": "path",
+              "required": false,
+              "rawToken": "$id=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "action",
+              "location": "path",
+              "required": false,
+              "rawToken": "$action=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Relayd",
+            "relayd",
+            "status"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "relayd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/relayd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``POST``\",\"relayd\",\"status\",\"toggle\",\"$nodeType=null,$id=null,$action=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

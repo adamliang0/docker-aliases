@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "ntpd.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ntpd.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Ntpd",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ntpd.rst:ntpd:service:gps:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntpd",
+          "controller": "service",
+          "command": "gps",
+          "pathTemplate": "/api/ntpd/service/gps",
+          "pathSegments": [
+            "api",
+            "ntpd",
+            "service",
+            "gps"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ntpd",
+            "ntpd",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ntpd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ntpd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ntpd\",\"service\",\"gps\",\"\""
+          }
+        },
+        {
+          "id": "core/ntpd.rst:ntpd:service:meta:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntpd",
+          "controller": "service",
+          "command": "meta",
+          "pathTemplate": "/api/ntpd/service/meta",
+          "pathSegments": [
+            "api",
+            "ntpd",
+            "service",
+            "meta"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ntpd",
+            "ntpd",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ntpd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ntpd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ntpd\",\"service\",\"meta\",\"\""
+          }
+        },
+        {
+          "id": "core/ntpd.rst:ntpd:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntpd",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/ntpd/service/status",
+          "pathSegments": [
+            "api",
+            "ntpd",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ntpd",
+            "ntpd",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ntpd.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ntpd.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ntpd\",\"service\",\"status\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

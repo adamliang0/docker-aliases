@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "wol.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Wol",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (WolController.php)",
+      "controllerFile": "WolController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Wol.xml <https://github.com/opnsense/plugins/blob/master/net/wol/src/opnsense/mvc/app/models/OPNsense/Wol/Wol.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/wol.rst:wol:wol:add_host:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "add_host",
+          "pathTemplate": "/api/wol/wol/add_host",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "add_host"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``POST``\",\"wol\",\"wol\",\"add_host\",\"\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:del_host:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "del_host",
+          "pathTemplate": "/api/wol/wol/del_host/{uuid}",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "del_host"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``POST``\",\"wol\",\"wol\",\"del_host\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "get",
+          "pathTemplate": "/api/wol/wol/get",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``GET``\",\"wol\",\"wol\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:get_host:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "get_host",
+          "pathTemplate": "/api/wol/wol/get_host/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "get_host"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``GET``\",\"wol\",\"wol\",\"get_host\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:getwake:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "getwake",
+          "pathTemplate": "/api/wol/wol/getwake",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "getwake"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``GET``\",\"wol\",\"wol\",\"getwake\",\"\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:search_host:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "search_host",
+          "pathTemplate": "/api/wol/wol/search_host",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "search_host"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``GET,POST``\",\"wol\",\"wol\",\"search_host\",\"\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "set",
+          "pathTemplate": "/api/wol/wol/set",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``POST``\",\"wol\",\"wol\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:set_host:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "set_host",
+          "pathTemplate": "/api/wol/wol/set_host/{uuid}",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "set_host"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``POST``\",\"wol\",\"wol\",\"set_host\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/wol.rst:wol:wol:wakeall:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wol",
+          "controller": "wol",
+          "command": "wakeall",
+          "pathTemplate": "/api/wol/wol/wakeall",
+          "pathSegments": [
+            "api",
+            "wol",
+            "wol",
+            "wakeall"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Wol",
+            "wol",
+            "wol"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "wol.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/wol.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "WolController.php",
+            "tableTitleRaw": "Resources (WolController.php)",
+            "rowRaw": "\"``POST``\",\"wol\",\"wol\",\"wakeall\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

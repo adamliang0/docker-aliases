@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "nodeexporter.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Nodeexporter",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/sysutils/node_exporter/src/opnsense/mvc/app/models/OPNsense/NodeExporter/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "nodeexporter",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/nodeexporter/general/get",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"nodeexporter\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nodeexporter",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/nodeexporter/general/set",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"nodeexporter\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nodeexporter",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/nodeexporter/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nodeexporter\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nodeexporter",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/nodeexporter/service/restart",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nodeexporter\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nodeexporter",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/nodeexporter/service/start",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nodeexporter\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "nodeexporter",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/nodeexporter/service/status",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"nodeexporter\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/nodeexporter.rst:nodeexporter:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "nodeexporter",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/nodeexporter/service/stop",
+          "pathSegments": [
+            "api",
+            "nodeexporter",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Nodeexporter",
+            "nodeexporter",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "nodeexporter.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/nodeexporter.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"nodeexporter\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

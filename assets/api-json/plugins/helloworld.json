@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "helloworld.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/helloworld.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Helloworld",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/helloworld.rst:helloworld:service:reload:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "helloworld",
+          "controller": "service",
+          "command": "reload",
+          "pathTemplate": "/api/helloworld/service/reload",
+          "pathSegments": [
+            "api",
+            "helloworld",
+            "service",
+            "reload"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Helloworld",
+            "helloworld",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "helloworld.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/helloworld.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"helloworld\",\"service\",\"reload\",\"\""
+          }
+        },
+        {
+          "id": "plugins/helloworld.rst:helloworld:service:test:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "helloworld",
+          "controller": "service",
+          "command": "test",
+          "pathTemplate": "/api/helloworld/service/test",
+          "pathSegments": [
+            "api",
+            "helloworld",
+            "service",
+            "test"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Helloworld",
+            "helloworld",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "helloworld.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/helloworld.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"helloworld\",\"service\",\"test\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `HelloWorld.xml <https://github.com/opnsense/plugins/blob/master/devel/helloworld/src/opnsense/mvc/app/models/OPNsense/HelloWorld/HelloWorld.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/helloworld.rst:helloworld:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "helloworld",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/helloworld/settings/get",
+          "pathSegments": [
+            "api",
+            "helloworld",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Helloworld",
+            "helloworld",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "helloworld.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/helloworld.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"helloworld\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/helloworld.rst:helloworld:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "helloworld",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/helloworld/settings/set",
+          "pathSegments": [
+            "api",
+            "helloworld",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Helloworld",
+            "helloworld",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "helloworld.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/helloworld.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"helloworld\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

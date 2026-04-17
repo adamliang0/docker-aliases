@@ -1,0 +1,697 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "stunnel.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Stunnel",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/stunnel.rst:stunnel:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/stunnel/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/stunnel/service/restart",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/stunnel/service/start",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "stunnel",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/stunnel/service/status",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"stunnel\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/stunnel/service/stop",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServicesController.php)",
+      "controllerFile": "ServicesController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Stunnel.xml <https://github.com/opnsense/plugins/blob/master/security/stunnel/src/opnsense/mvc/app/models/OPNsense/Stunnel/Stunnel.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "add_item",
+          "pathTemplate": "/api/stunnel/services/add_item",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"services\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "del_item",
+          "pathTemplate": "/api/stunnel/services/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"services\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "get",
+          "pathTemplate": "/api/stunnel/services/get",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``GET``\",\"stunnel\",\"services\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "get_item",
+          "pathTemplate": "/api/stunnel/services/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``GET``\",\"stunnel\",\"services\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "search_item",
+          "pathTemplate": "/api/stunnel/services/search_item",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``GET,POST``\",\"stunnel\",\"services\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "set",
+          "pathTemplate": "/api/stunnel/services/set",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"services\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "set_item",
+          "pathTemplate": "/api/stunnel/services/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"services\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/stunnel.rst:stunnel:services:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "stunnel",
+          "controller": "services",
+          "command": "toggle_item",
+          "pathTemplate": "/api/stunnel/services/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "stunnel",
+            "services",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Stunnel",
+            "stunnel",
+            "services"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "stunnel.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/stunnel.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServicesController.php",
+            "tableTitleRaw": "Service (ServicesController.php)",
+            "rowRaw": "\"``POST``\",\"stunnel\",\"services\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

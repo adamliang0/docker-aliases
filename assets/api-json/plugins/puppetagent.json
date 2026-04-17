@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "puppetagent.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Puppetagent",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "puppetagent",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/puppetagent/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"puppetagent\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "puppetagent",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/puppetagent/service/restart",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"puppetagent\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "puppetagent",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/puppetagent/service/start",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"puppetagent\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "puppetagent",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/puppetagent/service/status",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"puppetagent\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "puppetagent",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/puppetagent/service/stop",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"puppetagent\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `PuppetAgent.xml <https://github.com/opnsense/plugins/blob/master/sysutils/puppet-agent/src/opnsense/mvc/app/models/OPNsense/PuppetAgent/PuppetAgent.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "puppetagent",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/puppetagent/settings/get",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"puppetagent\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/puppetagent.rst:puppetagent:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "puppetagent",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/puppetagent/settings/set",
+          "pathSegments": [
+            "api",
+            "puppetagent",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Puppetagent",
+            "puppetagent",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "puppetagent.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/puppetagent.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"puppetagent\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

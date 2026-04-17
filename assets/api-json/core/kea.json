@@ -1,0 +1,2687 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "kea.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Kea",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (CtrlAgentController.php)",
+      "controllerFile": "CtrlAgentController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `KeaCtrlAgent.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Kea/KeaCtrlAgent.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/kea.rst:kea:ctrl_agent:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "ctrl_agent",
+          "command": "get",
+          "pathTemplate": "/api/kea/ctrl_agent/get",
+          "pathSegments": [
+            "api",
+            "kea",
+            "ctrl_agent",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "ctrl_agent"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CtrlAgentController.php",
+            "tableTitleRaw": "Resources (CtrlAgentController.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"ctrl_agent\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:ctrl_agent:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "ctrl_agent",
+          "command": "set",
+          "pathTemplate": "/api/kea/ctrl_agent/set",
+          "pathSegments": [
+            "api",
+            "kea",
+            "ctrl_agent",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "ctrl_agent"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "CtrlAgentController.php",
+            "tableTitleRaw": "Resources (CtrlAgentController.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"ctrl_agent\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (Dhcpv4Controller.php)",
+      "controllerFile": "Dhcpv4Controller.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `KeaDhcpv4.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Kea/KeaDhcpv4.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/kea.rst:kea:dhcpv4:add_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "add_peer",
+          "pathTemplate": "/api/kea/dhcpv4/add_peer",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "add_peer"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"add_peer\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:add_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "add_reservation",
+          "pathTemplate": "/api/kea/dhcpv4/add_reservation",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "add_reservation"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"add_reservation\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:add_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "add_subnet",
+          "pathTemplate": "/api/kea/dhcpv4/add_subnet",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "add_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"add_subnet\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:del_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "del_peer",
+          "pathTemplate": "/api/kea/dhcpv4/del_peer/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "del_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"del_peer\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:del_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "del_reservation",
+          "pathTemplate": "/api/kea/dhcpv4/del_reservation/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "del_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"del_reservation\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:del_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "del_subnet",
+          "pathTemplate": "/api/kea/dhcpv4/del_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "del_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"del_subnet\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:download_reservations:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "download_reservations",
+          "pathTemplate": "/api/kea/dhcpv4/download_reservations",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "download_reservations"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv4\",\"download_reservations\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "get",
+          "pathTemplate": "/api/kea/dhcpv4/get",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv4\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:get_peer:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "get_peer",
+          "pathTemplate": "/api/kea/dhcpv4/get_peer/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "get_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv4\",\"get_peer\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:get_reservation:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "get_reservation",
+          "pathTemplate": "/api/kea/dhcpv4/get_reservation/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "get_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv4\",\"get_reservation\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:get_subnet:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "get_subnet",
+          "pathTemplate": "/api/kea/dhcpv4/get_subnet/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "get_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv4\",\"get_subnet\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:search_peer:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "search_peer",
+          "pathTemplate": "/api/kea/dhcpv4/search_peer",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "search_peer"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv4\",\"search_peer\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:search_reservation:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "search_reservation",
+          "pathTemplate": "/api/kea/dhcpv4/search_reservation",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "search_reservation"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv4\",\"search_reservation\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:search_subnet:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "search_subnet",
+          "pathTemplate": "/api/kea/dhcpv4/search_subnet",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "search_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv4\",\"search_subnet\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "set",
+          "pathTemplate": "/api/kea/dhcpv4/set",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:set_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "set_peer",
+          "pathTemplate": "/api/kea/dhcpv4/set_peer/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "set_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"set_peer\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:set_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "set_reservation",
+          "pathTemplate": "/api/kea/dhcpv4/set_reservation/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "set_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"set_reservation\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:set_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "set_subnet",
+          "pathTemplate": "/api/kea/dhcpv4/set_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "set_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"set_subnet\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv4:upload_reservations:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv4",
+          "command": "upload_reservations",
+          "pathTemplate": "/api/kea/dhcpv4/upload_reservations",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv4",
+            "upload_reservations"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv4"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv4Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv4Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv4\",\"upload_reservations\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (Dhcpv6Controller.php)",
+      "controllerFile": "Dhcpv6Controller.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `KeaDhcpv6.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Kea/KeaDhcpv6.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/kea.rst:kea:dhcpv6:add_pd_pool:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "add_pd_pool",
+          "pathTemplate": "/api/kea/dhcpv6/add_pd_pool",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "add_pd_pool"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"add_pd_pool\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:add_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "add_peer",
+          "pathTemplate": "/api/kea/dhcpv6/add_peer",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "add_peer"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"add_peer\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:add_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "add_reservation",
+          "pathTemplate": "/api/kea/dhcpv6/add_reservation",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "add_reservation"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"add_reservation\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:add_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "add_subnet",
+          "pathTemplate": "/api/kea/dhcpv6/add_subnet",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "add_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"add_subnet\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:del_pd_pool:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "del_pd_pool",
+          "pathTemplate": "/api/kea/dhcpv6/del_pd_pool/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "del_pd_pool"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"del_pd_pool\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:del_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "del_peer",
+          "pathTemplate": "/api/kea/dhcpv6/del_peer/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "del_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"del_peer\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:del_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "del_reservation",
+          "pathTemplate": "/api/kea/dhcpv6/del_reservation/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "del_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"del_reservation\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:del_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "del_subnet",
+          "pathTemplate": "/api/kea/dhcpv6/del_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "del_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"del_subnet\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:download_reservations:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "download_reservations",
+          "pathTemplate": "/api/kea/dhcpv6/download_reservations",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "download_reservations"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"download_reservations\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "get",
+          "pathTemplate": "/api/kea/dhcpv6/get",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:get_pd_pool:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "get_pd_pool",
+          "pathTemplate": "/api/kea/dhcpv6/get_pd_pool/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "get_pd_pool"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"get_pd_pool\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:get_peer:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "get_peer",
+          "pathTemplate": "/api/kea/dhcpv6/get_peer/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "get_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"get_peer\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:get_reservation:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "get_reservation",
+          "pathTemplate": "/api/kea/dhcpv6/get_reservation/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "get_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"get_reservation\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:get_subnet:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "get_subnet",
+          "pathTemplate": "/api/kea/dhcpv6/get_subnet/{uuid?}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "get_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"dhcpv6\",\"get_subnet\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:search_pd_pool:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "search_pd_pool",
+          "pathTemplate": "/api/kea/dhcpv6/search_pd_pool",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "search_pd_pool"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv6\",\"search_pd_pool\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:search_peer:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "search_peer",
+          "pathTemplate": "/api/kea/dhcpv6/search_peer",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "search_peer"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv6\",\"search_peer\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:search_reservation:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "search_reservation",
+          "pathTemplate": "/api/kea/dhcpv6/search_reservation",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "search_reservation"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv6\",\"search_reservation\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:search_subnet:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "search_subnet",
+          "pathTemplate": "/api/kea/dhcpv6/search_subnet",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "search_subnet"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``GET,POST``\",\"kea\",\"dhcpv6\",\"search_subnet\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "set",
+          "pathTemplate": "/api/kea/dhcpv6/set",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:set_pd_pool:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "set_pd_pool",
+          "pathTemplate": "/api/kea/dhcpv6/set_pd_pool/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "set_pd_pool"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"set_pd_pool\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:set_peer:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "set_peer",
+          "pathTemplate": "/api/kea/dhcpv6/set_peer/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "set_peer"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"set_peer\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:set_reservation:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "set_reservation",
+          "pathTemplate": "/api/kea/dhcpv6/set_reservation/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "set_reservation"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"set_reservation\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:set_subnet:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "set_subnet",
+          "pathTemplate": "/api/kea/dhcpv6/set_subnet/{uuid}",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "set_subnet"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"set_subnet\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:dhcpv6:upload_reservations:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "dhcpv6",
+          "command": "upload_reservations",
+          "pathTemplate": "/api/kea/dhcpv6/upload_reservations",
+          "pathSegments": [
+            "api",
+            "kea",
+            "dhcpv6",
+            "upload_reservations"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "dhcpv6"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "Dhcpv6Controller.php",
+            "tableTitleRaw": "Resources (Dhcpv6Controller.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"dhcpv6\",\"upload_reservations\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Abstract",
+      "callable": false,
+      "titleRaw": "Abstract [non-callable] (LeasesController.php)",
+      "controllerFile": "LeasesController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/kea.rst:kea:leases:search:GET",
+          "callable": false,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "leases",
+          "command": "search",
+          "pathTemplate": "/api/kea/leases/search",
+          "pathSegments": [
+            "api",
+            "kea",
+            "leases",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "leases"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Abstract",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Abstract [non-callable] (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"leases\",\"search\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/kea.rst:kea:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/kea/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "kea",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/kea/service/restart",
+          "pathSegments": [
+            "api",
+            "kea",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/kea/service/start",
+          "pathSegments": [
+            "api",
+            "kea",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "kea",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/kea/service/status",
+          "pathSegments": [
+            "api",
+            "kea",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"kea\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/kea.rst:kea:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "kea",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/kea/service/stop",
+          "pathSegments": [
+            "api",
+            "kea",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Kea",
+            "kea",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "kea.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/kea.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"kea\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

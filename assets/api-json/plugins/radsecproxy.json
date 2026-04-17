@@ -1,0 +1,2562 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "radsecproxy.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Radsecproxy",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ClientsController.php)",
+      "controllerFile": "ClientsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "add_item",
+          "pathTemplate": "/api/radsecproxy/clients/add_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"clients\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "del_item",
+          "pathTemplate": "/api/radsecproxy/clients/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"clients\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/clients/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"clients\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "get_item",
+          "pathTemplate": "/api/radsecproxy/clients/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"clients\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "search_item",
+          "pathTemplate": "/api/radsecproxy/clients/search_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"radsecproxy\",\"clients\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/clients/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"clients\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "set_item",
+          "pathTemplate": "/api/radsecproxy/clients/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"clients\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:clients:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "clients",
+          "command": "toggle_item",
+          "pathTemplate": "/api/radsecproxy/clients/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "clients",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "clients"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientsController.php",
+            "tableTitleRaw": "Resources (ClientsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"clients\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/general/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/general/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RealmsController.php)",
+      "controllerFile": "RealmsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "add_item",
+          "pathTemplate": "/api/radsecproxy/realms/add_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"realms\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "del_item",
+          "pathTemplate": "/api/radsecproxy/realms/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"realms\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/realms/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"realms\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "get_item",
+          "pathTemplate": "/api/radsecproxy/realms/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"realms\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "search_item",
+          "pathTemplate": "/api/radsecproxy/realms/search_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"radsecproxy\",\"realms\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/realms/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"realms\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "set_item",
+          "pathTemplate": "/api/radsecproxy/realms/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"realms\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:realms:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "realms",
+          "command": "toggle_item",
+          "pathTemplate": "/api/radsecproxy/realms/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "realms",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "realms"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RealmsController.php",
+            "tableTitleRaw": "Resources (RealmsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"realms\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (RewritesController.php)",
+      "controllerFile": "RewritesController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "add_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/add_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"rewrites\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "del_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"rewrites\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/rewrites/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"rewrites\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "get_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"rewrites\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "search_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/search_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``GET,POST``\",\"radsecproxy\",\"rewrites\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/rewrites/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"rewrites\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "set_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"rewrites\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:rewrites:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "rewrites",
+          "command": "toggle_item",
+          "pathTemplate": "/api/radsecproxy/rewrites/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "rewrites",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "rewrites"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "RewritesController.php",
+            "tableTitleRaw": "Resources (RewritesController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"rewrites\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ServersController.php)",
+      "controllerFile": "ServersController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "add_item",
+          "pathTemplate": "/api/radsecproxy/servers/add_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"servers\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "del_item",
+          "pathTemplate": "/api/radsecproxy/servers/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"servers\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/servers/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"servers\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "get_item",
+          "pathTemplate": "/api/radsecproxy/servers/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"servers\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "search_item",
+          "pathTemplate": "/api/radsecproxy/servers/search_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``GET,POST``\",\"radsecproxy\",\"servers\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/servers/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"servers\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "set_item",
+          "pathTemplate": "/api/radsecproxy/servers/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"servers\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:servers:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "servers",
+          "command": "toggle_item",
+          "pathTemplate": "/api/radsecproxy/servers/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "servers",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "servers"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServersController.php",
+            "tableTitleRaw": "Resources (ServersController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"servers\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/radsecproxy/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/radsecproxy/service/restart",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/radsecproxy/service/start",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/radsecproxy/service/status",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/radsecproxy/service/stop",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (TlsController.php)",
+      "controllerFile": "TlsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `RadSecProxy.xml <https://github.com/opnsense/plugins/blob/master/net/radsecproxy/src/opnsense/mvc/app/models/OPNsense/RadSecProxy/RadSecProxy.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "add_item",
+          "pathTemplate": "/api/radsecproxy/tls/add_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"tls\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "del_item",
+          "pathTemplate": "/api/radsecproxy/tls/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"tls\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "get",
+          "pathTemplate": "/api/radsecproxy/tls/get",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"tls\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "get_item",
+          "pathTemplate": "/api/radsecproxy/tls/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``GET``\",\"radsecproxy\",\"tls\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "search_item",
+          "pathTemplate": "/api/radsecproxy/tls/search_item",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"radsecproxy\",\"tls\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "set",
+          "pathTemplate": "/api/radsecproxy/tls/set",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"tls\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "set_item",
+          "pathTemplate": "/api/radsecproxy/tls/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"tls\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/radsecproxy.rst:radsecproxy:tls:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "radsecproxy",
+          "controller": "tls",
+          "command": "toggle_item",
+          "pathTemplate": "/api/radsecproxy/tls/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "radsecproxy",
+            "tls",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Radsecproxy",
+            "radsecproxy",
+            "tls"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "radsecproxy.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/radsecproxy.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TlsController.php",
+            "tableTitleRaw": "Resources (TlsController.php)",
+            "rowRaw": "\"``POST``\",\"radsecproxy\",\"tls\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

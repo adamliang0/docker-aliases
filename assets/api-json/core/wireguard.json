@@ -1,0 +1,1584 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "wireguard.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Wireguard",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ClientController.php)",
+      "controllerFile": "ClientController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Client.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Wireguard/Client.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/wireguard.rst:wireguard:client:add_client:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "add_client",
+          "pathTemplate": "/api/wireguard/client/add_client",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "add_client"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"add_client\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:add_client_builder:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "add_client_builder",
+          "pathTemplate": "/api/wireguard/client/add_client_builder",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "add_client_builder"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"client\",\"add_client_builder\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:del_client:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "del_client",
+          "pathTemplate": "/api/wireguard/client/del_client/{uuid}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "del_client"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"client\",\"del_client\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "get",
+          "pathTemplate": "/api/wireguard/client/get",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:get_client:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "get_client",
+          "pathTemplate": "/api/wireguard/client/get_client/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "get_client"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"get_client\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:get_client_builder:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "get_client_builder",
+          "pathTemplate": "/api/wireguard/client/get_client_builder",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "get_client_builder"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"get_client_builder\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:get_server_info:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "get_server_info",
+          "pathTemplate": "/api/wireguard/client/get_server_info/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "get_server_info"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"get_server_info\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:list_servers:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "list_servers",
+          "pathTemplate": "/api/wireguard/client/list_servers",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "list_servers"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"list_servers\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:psk:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "psk",
+          "pathTemplate": "/api/wireguard/client/psk",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "psk"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"client\",\"psk\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:search_client:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "search_client",
+          "pathTemplate": "/api/wireguard/client/search_client",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "search_client"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``GET,POST``\",\"wireguard\",\"client\",\"search_client\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "set",
+          "pathTemplate": "/api/wireguard/client/set",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"client\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:set_client:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "set_client",
+          "pathTemplate": "/api/wireguard/client/set_client/{uuid}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "set_client"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"client\",\"set_client\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:client:toggle_client:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "client",
+          "command": "toggle_client",
+          "pathTemplate": "/api/wireguard/client/toggle_client/{uuid}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "client",
+            "toggle_client"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "client"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ClientController.php",
+            "tableTitleRaw": "Resources (ClientController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"client\",\"toggle_client\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Wireguard/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/wireguard.rst:wireguard:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/wireguard/general/get",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "general"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/wireguard/general/set",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "general"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ServerController.php)",
+      "controllerFile": "ServerController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Server.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Wireguard/Server.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/wireguard.rst:wireguard:server:add_server:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "add_server",
+          "pathTemplate": "/api/wireguard/server/add_server/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "add_server"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"server\",\"add_server\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:del_server:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "del_server",
+          "pathTemplate": "/api/wireguard/server/del_server/{uuid}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "del_server"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"server\",\"del_server\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "get",
+          "pathTemplate": "/api/wireguard/server/get",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"server\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:get_server:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "get_server",
+          "pathTemplate": "/api/wireguard/server/get_server/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "get_server"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"server\",\"get_server\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:key_pair:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "key_pair",
+          "pathTemplate": "/api/wireguard/server/key_pair",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "key_pair"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"server\",\"key_pair\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:search_server:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "search_server",
+          "pathTemplate": "/api/wireguard/server/search_server",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "search_server"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``GET,POST``\",\"wireguard\",\"server\",\"search_server\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "set",
+          "pathTemplate": "/api/wireguard/server/set",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"server\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:set_server:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "set_server",
+          "pathTemplate": "/api/wireguard/server/set_server/{uuid?}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "set_server"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"server\",\"set_server\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:server:toggle_server:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "server",
+          "command": "toggle_server",
+          "pathTemplate": "/api/wireguard/server/toggle_server/{uuid}",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "server",
+            "toggle_server"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "server"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ServerController.php",
+            "tableTitleRaw": "Resources (ServerController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"server\",\"toggle_server\",\"$uuid\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/wireguard.rst:wireguard:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/wireguard/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/wireguard/service/restart",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:service:show:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "show",
+          "pathTemplate": "/api/wireguard/service/show",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "show"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"service\",\"show\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/wireguard/service/start",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/wireguard/service/status",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"wireguard\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/wireguard.rst:wireguard:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "wireguard",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/wireguard/service/stop",
+          "pathSegments": [
+            "api",
+            "wireguard",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Wireguard",
+            "wireguard",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "wireguard.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/wireguard.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"wireguard\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,508 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "cron.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Cron",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/cron.rst:cron:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/cron/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "cron",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"service\",\"reconfigure\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Cron.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Cron/Cron.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/cron.rst:cron:settings:add_job:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "add_job",
+          "pathTemplate": "/api/cron/settings/add_job",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "add_job"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"settings\",\"add_job\",\"\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:del_job:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "del_job",
+          "pathTemplate": "/api/cron/settings/del_job/{uuid}",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "del_job"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"settings\",\"del_job\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/cron/settings/get",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"cron\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:get_job:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "get_job",
+          "pathTemplate": "/api/cron/settings/get_job/{uuid?}",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "get_job"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"cron\",\"settings\",\"get_job\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:search_jobs:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "search_jobs",
+          "pathTemplate": "/api/cron/settings/search_jobs",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "search_jobs"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"cron\",\"settings\",\"search_jobs\",\"\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/cron/settings/set",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:set_job:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "set_job",
+          "pathTemplate": "/api/cron/settings/set_job/{uuid}",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "set_job"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"settings\",\"set_job\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/cron.rst:cron:settings:toggle_job:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cron",
+          "controller": "settings",
+          "command": "toggle_job",
+          "pathTemplate": "/api/cron/settings/toggle_job/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "cron",
+            "settings",
+            "toggle_job"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Cron",
+            "cron",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "cron.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/cron.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"cron\",\"settings\",\"toggle_job\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

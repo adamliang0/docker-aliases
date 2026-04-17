@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "netdata.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Netdata",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/net-mgmt/netdata/src/opnsense/mvc/app/models/OPNsense/Netdata/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/netdata.rst:netdata:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "netdata",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/netdata/general/get",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"netdata\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/netdata.rst:netdata:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "netdata",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/netdata/general/set",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"netdata\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/netdata.rst:netdata:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "netdata",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/netdata/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"netdata\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/netdata.rst:netdata:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "netdata",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/netdata/service/restart",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"netdata\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/netdata.rst:netdata:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "netdata",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/netdata/service/start",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"netdata\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/netdata.rst:netdata:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "netdata",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/netdata/service/status",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"netdata\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/netdata.rst:netdata:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "netdata",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/netdata/service/stop",
+          "pathSegments": [
+            "api",
+            "netdata",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Netdata",
+            "netdata",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "netdata.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/netdata.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"netdata\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

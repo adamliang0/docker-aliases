@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "syslog.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Syslog",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/syslog.rst:syslog:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/syslog/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:reset:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "reset",
+          "pathTemplate": "/api/syslog/service/reset",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "reset"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"service\",\"reset\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/syslog/service/restart",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/syslog/service/start",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:stats:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "stats",
+          "pathTemplate": "/api/syslog/service/stats",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "stats"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"syslog\",\"service\",\"stats\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/syslog/service/status",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"syslog\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/syslog/service/stop",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Syslog.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Syslog/Syslog.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/syslog.rst:syslog:settings:add_destination:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "add_destination",
+          "pathTemplate": "/api/syslog/settings/add_destination",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "add_destination"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"settings\",\"add_destination\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:del_destination:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "del_destination",
+          "pathTemplate": "/api/syslog/settings/del_destination/{uuid}",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "del_destination"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"settings\",\"del_destination\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/syslog/settings/get",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"syslog\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:get_destination:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "get_destination",
+          "pathTemplate": "/api/syslog/settings/get_destination/{uuid?}",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "get_destination"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"syslog\",\"settings\",\"get_destination\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:search_destinations:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "search_destinations",
+          "pathTemplate": "/api/syslog/settings/search_destinations",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "search_destinations"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"syslog\",\"settings\",\"search_destinations\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/syslog/settings/set",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:set_destination:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "set_destination",
+          "pathTemplate": "/api/syslog/settings/set_destination/{uuid}",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "set_destination"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"settings\",\"set_destination\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/syslog.rst:syslog:settings:toggle_destination:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "syslog",
+          "controller": "settings",
+          "command": "toggle_destination",
+          "pathTemplate": "/api/syslog/settings/toggle_destination/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "syslog",
+            "settings",
+            "toggle_destination"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Syslog",
+            "syslog",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "syslog.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/syslog.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"syslog\",\"settings\",\"toggle_destination\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

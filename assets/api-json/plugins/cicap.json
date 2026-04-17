@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "cicap.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Cicap",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AntivirusController.php)",
+      "controllerFile": "AntivirusController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Antivirus.xml <https://github.com/opnsense/plugins/blob/master/www/c-icap/src/opnsense/mvc/app/models/OPNsense/CICAP/Antivirus.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/cicap.rst:cicap:antivirus:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cicap",
+          "controller": "antivirus",
+          "command": "get",
+          "pathTemplate": "/api/cicap/antivirus/get",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "antivirus",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "antivirus"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AntivirusController.php",
+            "tableTitleRaw": "Resources (AntivirusController.php)",
+            "rowRaw": "\"``GET``\",\"cicap\",\"antivirus\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:antivirus:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "antivirus",
+          "command": "set",
+          "pathTemplate": "/api/cicap/antivirus/set",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "antivirus",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "antivirus"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AntivirusController.php",
+            "tableTitleRaw": "Resources (AntivirusController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"antivirus\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/www/c-icap/src/opnsense/mvc/app/models/OPNsense/CICAP/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/cicap.rst:cicap:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cicap",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/cicap/general/get",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"cicap\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/cicap/general/set",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/cicap.rst:cicap:service:checkclamav:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "checkclamav",
+          "pathTemplate": "/api/cicap/service/checkclamav",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "checkclamav"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"cicap\",\"service\",\"checkclamav\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/cicap/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/cicap/service/restart",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/cicap/service/start",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/cicap/service/status",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"cicap\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/cicap.rst:cicap:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "cicap",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/cicap/service/stop",
+          "pathSegments": [
+            "api",
+            "cicap",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Cicap",
+            "cicap",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "cicap.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/cicap.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"cicap\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

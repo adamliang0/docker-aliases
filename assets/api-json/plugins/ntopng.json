@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "ntopng.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Ntopng",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/net/ntopng/src/opnsense/mvc/app/models/OPNsense/Ntopng/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/ntopng.rst:ntopng:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntopng",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/ntopng/general/get",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"ntopng\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ntopng",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/ntopng/general/set",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"ntopng\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:checkredis:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "checkredis",
+          "pathTemplate": "/api/ntopng/service/checkredis",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "checkredis"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ntopng\",\"service\",\"checkredis\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/ntopng/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ntopng\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/ntopng/service/restart",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ntopng\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/ntopng/service/start",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ntopng\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/ntopng/service/status",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ntopng\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/ntopng.rst:ntopng:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ntopng",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/ntopng/service/stop",
+          "pathSegments": [
+            "api",
+            "ntopng",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Ntopng",
+            "ntopng",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "ntopng.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/ntopng.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ntopng\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

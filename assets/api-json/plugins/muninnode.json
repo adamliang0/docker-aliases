@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "muninnode.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Muninnode",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/sysutils/munin-node/src/opnsense/mvc/app/models/OPNsense/Muninnode/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/muninnode.rst:muninnode:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "muninnode",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/muninnode/general/get",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"muninnode\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/muninnode.rst:muninnode:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "muninnode",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/muninnode/general/set",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"muninnode\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/muninnode.rst:muninnode:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "muninnode",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/muninnode/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"muninnode\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/muninnode.rst:muninnode:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "muninnode",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/muninnode/service/restart",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"muninnode\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/muninnode.rst:muninnode:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "muninnode",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/muninnode/service/start",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"muninnode\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/muninnode.rst:muninnode:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "muninnode",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/muninnode/service/status",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"muninnode\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/muninnode.rst:muninnode:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "muninnode",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/muninnode/service/stop",
+          "pathSegments": [
+            "api",
+            "muninnode",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Muninnode",
+            "muninnode",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "muninnode.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/muninnode.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"muninnode\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

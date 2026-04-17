@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "dyndns.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Dyndns",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (AccountsController.php)",
+      "controllerFile": "AccountsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `DynDNS.xml <https://github.com/opnsense/plugins/blob/master/dns/ddclient/src/opnsense/mvc/app/models/OPNsense/DynDNS/DynDNS.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "add_item",
+          "pathTemplate": "/api/dyndns/accounts/add_item",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"accounts\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "del_item",
+          "pathTemplate": "/api/dyndns/accounts/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"accounts\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "get",
+          "pathTemplate": "/api/dyndns/accounts/get",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``GET``\",\"dyndns\",\"accounts\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "get_item",
+          "pathTemplate": "/api/dyndns/accounts/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``GET``\",\"dyndns\",\"accounts\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "search_item",
+          "pathTemplate": "/api/dyndns/accounts/search_item",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"dyndns\",\"accounts\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "set",
+          "pathTemplate": "/api/dyndns/accounts/set",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"accounts\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "set_item",
+          "pathTemplate": "/api/dyndns/accounts/set_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"accounts\",\"set_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:accounts:toggle_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "accounts",
+          "command": "toggle_item",
+          "pathTemplate": "/api/dyndns/accounts/toggle_item/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "accounts",
+            "toggle_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "accounts"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "AccountsController.php",
+            "tableTitleRaw": "Resources (AccountsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"accounts\",\"toggle_item\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dyndns.rst:dyndns:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/dyndns/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/dyndns/service/restart",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/dyndns/service/start",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dyndns",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/dyndns/service/status",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"dyndns\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/dyndns/service/stop",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `DynDNS.xml <https://github.com/opnsense/plugins/blob/master/dns/ddclient/src/opnsense/mvc/app/models/OPNsense/DynDNS/DynDNS.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/dyndns.rst:dyndns:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dyndns",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/dyndns/settings/get",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"dyndns\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dyndns.rst:dyndns:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dyndns",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/dyndns/settings/set",
+          "pathSegments": [
+            "api",
+            "dyndns",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dyndns",
+            "dyndns",
+            "settings"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dyndns.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dyndns.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"dyndns\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

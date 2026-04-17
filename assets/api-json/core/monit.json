@@ -1,0 +1,1454 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "monit.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Monit",
+  "tables": [
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/monit.rst:monit:service:check:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "check",
+          "pathTemplate": "/api/monit/service/check",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "check"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"service\",\"check\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/monit/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/monit/service/restart",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/monit/service/start",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/monit/service/status",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/monit/service/stop",
+          "pathSegments": [
+            "api",
+            "monit",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Monit.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/Monit/Monit.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/monit.rst:monit:settings:add_alert:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "add_alert",
+          "pathTemplate": "/api/monit/settings/add_alert",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "add_alert"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"add_alert\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:add_service:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "add_service",
+          "pathTemplate": "/api/monit/settings/add_service",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "add_service"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"add_service\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:add_test:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "add_test",
+          "pathTemplate": "/api/monit/settings/add_test",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "add_test"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"add_test\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:del_alert:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "del_alert",
+          "pathTemplate": "/api/monit/settings/del_alert/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "del_alert"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"del_alert\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:del_service:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "del_service",
+          "pathTemplate": "/api/monit/settings/del_service/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "del_service"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"del_service\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:del_test:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "del_test",
+          "pathTemplate": "/api/monit/settings/del_test/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "del_test"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"del_test\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/monit/settings/get",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:get_alert:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "get_alert",
+          "pathTemplate": "/api/monit/settings/get_alert/{uuid?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "get_alert"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"settings\",\"get_alert\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:get_general:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "get_general",
+          "pathTemplate": "/api/monit/settings/get_general",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "get_general"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"settings\",\"get_general\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:get_service:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "get_service",
+          "pathTemplate": "/api/monit/settings/get_service/{uuid?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "get_service"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"settings\",\"get_service\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:get_test:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "get_test",
+          "pathTemplate": "/api/monit/settings/get_test/{uuid?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "get_test"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"settings\",\"get_test\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:search_alert:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "search_alert",
+          "pathTemplate": "/api/monit/settings/search_alert",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "search_alert"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"monit\",\"settings\",\"search_alert\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:search_service:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "search_service",
+          "pathTemplate": "/api/monit/settings/search_service",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "search_service"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"monit\",\"settings\",\"search_service\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:search_test:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "search_test",
+          "pathTemplate": "/api/monit/settings/search_test",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "search_test"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"monit\",\"settings\",\"search_test\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/monit/settings/set",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:set_alert:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "set_alert",
+          "pathTemplate": "/api/monit/settings/set_alert/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "set_alert"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"set_alert\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:set_service:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "set_service",
+          "pathTemplate": "/api/monit/settings/set_service/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "set_service"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"set_service\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:set_test:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "set_test",
+          "pathTemplate": "/api/monit/settings/set_test/{uuid}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "set_test"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"set_test\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:toggle_alert:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "toggle_alert",
+          "pathTemplate": "/api/monit/settings/toggle_alert/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "toggle_alert"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"toggle_alert\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/monit.rst:monit:settings:toggle_service:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "monit",
+          "controller": "settings",
+          "command": "toggle_service",
+          "pathTemplate": "/api/monit/settings/toggle_service/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "settings",
+            "toggle_service"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"monit\",\"settings\",\"toggle_service\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (StatusController.php)",
+      "controllerFile": "StatusController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/monit.rst:monit:status:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "monit",
+          "controller": "status",
+          "command": "get",
+          "pathTemplate": "/api/monit/status/get/{format?}",
+          "pathSegments": [
+            "api",
+            "monit",
+            "status",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "format",
+              "location": "path",
+              "required": false,
+              "rawToken": "$format=xml",
+              "defaultValue": "xml",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Monit",
+            "monit",
+            "status"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "monit.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/monit.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "StatusController.php",
+            "tableTitleRaw": "Resources (StatusController.php)",
+            "rowRaw": "\"``GET``\",\"monit\",\"status\",\"get\",\"$format=xml\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

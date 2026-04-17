@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "hwprobe.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Hwprobe",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/sysutils/hw-probe/src/opnsense/mvc/app/models/OPNsense/Hwprobe/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hwprobe",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/hwprobe/general/get",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"hwprobe\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hwprobe",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/hwprobe/general/set",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"hwprobe\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/hwprobe/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hwprobe\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:report:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "report",
+          "pathTemplate": "/api/hwprobe/service/report",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "report"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"hwprobe\",\"service\",\"report\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/hwprobe/service/restart",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hwprobe\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/hwprobe/service/start",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hwprobe\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/hwprobe/service/status",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"hwprobe\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/hwprobe.rst:hwprobe:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "hwprobe",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/hwprobe/service/stop",
+          "pathSegments": [
+            "api",
+            "hwprobe",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Hwprobe",
+            "hwprobe",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "hwprobe.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/hwprobe.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"hwprobe\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

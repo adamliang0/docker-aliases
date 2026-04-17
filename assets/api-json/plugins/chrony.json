@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "chrony.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Chrony",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (GeneralController.php)",
+      "controllerFile": "GeneralController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `General.xml <https://github.com/opnsense/plugins/blob/master/net/chrony/src/opnsense/mvc/app/models/OPNsense/Chrony/General.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "plugins/chrony.rst:chrony:general:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "general",
+          "command": "get",
+          "pathTemplate": "/api/chrony/general/get",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "general",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"general\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:general:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "chrony",
+          "controller": "general",
+          "command": "set",
+          "pathTemplate": "/api/chrony/general/set",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "general",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "general"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "GeneralController.php",
+            "tableTitleRaw": "Resources (GeneralController.php)",
+            "rowRaw": "\"``POST``\",\"chrony\",\"general\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/chrony.rst:chrony:service:chronyauthdata:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "chronyauthdata",
+          "pathTemplate": "/api/chrony/service/chronyauthdata",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "chronyauthdata"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"service\",\"chronyauthdata\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:chronysources:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "chronysources",
+          "pathTemplate": "/api/chrony/service/chronysources",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "chronysources"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"service\",\"chronysources\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:chronysourcestats:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "chronysourcestats",
+          "pathTemplate": "/api/chrony/service/chronysourcestats",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "chronysourcestats"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"service\",\"chronysourcestats\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:chronytracking:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "chronytracking",
+          "pathTemplate": "/api/chrony/service/chronytracking",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "chronytracking"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"service\",\"chronytracking\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/chrony/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"chrony\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/chrony/service/restart",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"chrony\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/chrony/service/start",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"chrony\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/chrony/service/status",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"chrony\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/chrony.rst:chrony:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "chrony",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/chrony/service/stop",
+          "pathSegments": [
+            "api",
+            "chrony",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Chrony",
+            "chrony",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "chrony.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/chrony.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"chrony\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

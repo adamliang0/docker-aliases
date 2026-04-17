@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "source": {
+    "category": "plugins",
+    "sourceFile": "dhcpv6.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Dhcpv6",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (LeasesController.php)",
+      "controllerFile": "LeasesController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:leases:del_lease:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv6",
+          "controller": "leases",
+          "command": "del_lease",
+          "pathTemplate": "/api/dhcpv6/leases/del_lease/{ip}",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "leases",
+            "del_lease"
+          ],
+          "pathParams": [
+            {
+              "name": "ip",
+              "location": "path",
+              "required": true,
+              "rawToken": "$ip",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "leases"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv6\",\"leases\",\"del_lease\",\"$ip\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:leases:search_lease:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dhcpv6",
+          "controller": "leases",
+          "command": "search_lease",
+          "pathTemplate": "/api/dhcpv6/leases/search_lease",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "leases",
+            "search_lease"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "leases"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"dhcpv6\",\"leases\",\"search_lease\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:leases:search_prefix:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dhcpv6",
+          "controller": "leases",
+          "command": "search_prefix",
+          "pathTemplate": "/api/dhcpv6/leases/search_prefix",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "leases",
+            "search_prefix"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "leases"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"dhcpv6\",\"leases\",\"search_prefix\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv6",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/dhcpv6/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv6\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv6",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/dhcpv6/service/restart",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv6\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv6",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/dhcpv6/service/start",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv6\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "dhcpv6",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/dhcpv6/service/status",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"dhcpv6\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "plugins/dhcpv6.rst:dhcpv6:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "dhcpv6",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/dhcpv6/service/stop",
+          "pathSegments": [
+            "api",
+            "dhcpv6",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "plugins",
+            "Dhcpv6",
+            "dhcpv6",
+            "service"
+          ],
+          "source": {
+            "category": "plugins",
+            "sourceFile": "dhcpv6.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/plugins/dhcpv6.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"dhcpv6\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

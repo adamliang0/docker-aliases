@@ -1,0 +1,4917 @@
+{
+  "version": 1,
+  "source": {
+    "category": "core",
+    "sourceFile": "ipsec.rst",
+    "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+    "extractedAt": "2026-04-17T19:36:24.372Z"
+  },
+  "title": "Ipsec",
+  "tables": [
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ConnectionsController.php)",
+      "controllerFile": "ConnectionsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Swanctl.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/Swanctl.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:connections:add_child:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "add_child",
+          "pathTemplate": "/api/ipsec/connections/add_child",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "add_child"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"add_child\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:add_connection:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "add_connection",
+          "pathTemplate": "/api/ipsec/connections/add_connection",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "add_connection"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"add_connection\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:add_local:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "add_local",
+          "pathTemplate": "/api/ipsec/connections/add_local",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "add_local"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"add_local\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:add_remote:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "add_remote",
+          "pathTemplate": "/api/ipsec/connections/add_remote",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "add_remote"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"add_remote\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:connection_exists:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "connection_exists",
+          "pathTemplate": "/api/ipsec/connections/connection_exists/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "connection_exists"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"connection_exists\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:del_child:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "del_child",
+          "pathTemplate": "/api/ipsec/connections/del_child/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "del_child"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"del_child\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:del_connection:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "del_connection",
+          "pathTemplate": "/api/ipsec/connections/del_connection/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "del_connection"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"del_connection\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:del_local:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "del_local",
+          "pathTemplate": "/api/ipsec/connections/del_local/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "del_local"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"del_local\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:del_remote:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "del_remote",
+          "pathTemplate": "/api/ipsec/connections/del_remote/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "del_remote"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"del_remote\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/connections/get",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:get_child:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "get_child",
+          "pathTemplate": "/api/ipsec/connections/get_child/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "get_child"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"get_child\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:get_connection:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "get_connection",
+          "pathTemplate": "/api/ipsec/connections/get_connection/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "get_connection"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"get_connection\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:get_local:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "get_local",
+          "pathTemplate": "/api/ipsec/connections/get_local/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "get_local"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"get_local\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:get_remote:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "get_remote",
+          "pathTemplate": "/api/ipsec/connections/get_remote/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "get_remote"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"get_remote\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:is_enabled:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "is_enabled",
+          "pathTemplate": "/api/ipsec/connections/is_enabled",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "is_enabled"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"is_enabled\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:search_child:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "search_child",
+          "pathTemplate": "/api/ipsec/connections/search_child",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "search_child"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"connections\",\"search_child\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:search_connection:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "search_connection",
+          "pathTemplate": "/api/ipsec/connections/search_connection",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "search_connection"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"connections\",\"search_connection\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:search_local:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "search_local",
+          "pathTemplate": "/api/ipsec/connections/search_local",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "search_local"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"connections\",\"search_local\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:search_remote:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "search_remote",
+          "pathTemplate": "/api/ipsec/connections/search_remote",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "search_remote"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"connections\",\"search_remote\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/connections/set",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:set_child:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "set_child",
+          "pathTemplate": "/api/ipsec/connections/set_child/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "set_child"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"set_child\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:set_connection:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "set_connection",
+          "pathTemplate": "/api/ipsec/connections/set_connection/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "set_connection"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"set_connection\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:set_local:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "set_local",
+          "pathTemplate": "/api/ipsec/connections/set_local/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "set_local"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"set_local\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:set_remote:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "set_remote",
+          "pathTemplate": "/api/ipsec/connections/set_remote/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "set_remote"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"set_remote\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:swanctl:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "swanctl",
+          "pathTemplate": "/api/ipsec/connections/swanctl",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "swanctl"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"connections\",\"swanctl\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "toggle",
+          "pathTemplate": "/api/ipsec/connections/toggle/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"toggle\",\"$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:toggle_child:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "toggle_child",
+          "pathTemplate": "/api/ipsec/connections/toggle_child/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "toggle_child"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"toggle_child\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:toggle_connection:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "toggle_connection",
+          "pathTemplate": "/api/ipsec/connections/toggle_connection/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "toggle_connection"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"toggle_connection\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:toggle_local:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "toggle_local",
+          "pathTemplate": "/api/ipsec/connections/toggle_local/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "toggle_local"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"toggle_local\",\"$uuid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:connections:toggle_remote:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "connections",
+          "command": "toggle_remote",
+          "pathTemplate": "/api/ipsec/connections/toggle_remote/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "connections",
+            "toggle_remote"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "connections"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ConnectionsController.php",
+            "tableTitleRaw": "Resources (ConnectionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"connections\",\"toggle_remote\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (KeyPairsController.php)",
+      "controllerFile": "KeyPairsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `IPsec.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/IPsec.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "add_item",
+          "pathTemplate": "/api/ipsec/key_pairs/add_item",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"key_pairs\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "del_item",
+          "pathTemplate": "/api/ipsec/key_pairs/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"key_pairs\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:gen_key_pair:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "gen_key_pair",
+          "pathTemplate": "/api/ipsec/key_pairs/gen_key_pair/{type}/{size?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "gen_key_pair"
+          ],
+          "pathParams": [
+            {
+              "name": "type",
+              "location": "path",
+              "required": true,
+              "rawToken": "$type",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "size",
+              "location": "path",
+              "required": false,
+              "rawToken": "$size=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"key_pairs\",\"gen_key_pair\",\"$type,$size=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/key_pairs/get",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"key_pairs\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "get_item",
+          "pathTemplate": "/api/ipsec/key_pairs/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"key_pairs\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "search_item",
+          "pathTemplate": "/api/ipsec/key_pairs/search_item",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"key_pairs\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/key_pairs/set",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"key_pairs\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:key_pairs:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "key_pairs",
+          "command": "set_item",
+          "pathTemplate": "/api/ipsec/key_pairs/set_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "key_pairs",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "key_pairs"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "KeyPairsController.php",
+            "tableTitleRaw": "Resources (KeyPairsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"key_pairs\",\"set_item\",\"$uuid=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (LeasesController.php)",
+      "controllerFile": "LeasesController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:leases:pools:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "leases",
+          "command": "pools",
+          "pathTemplate": "/api/ipsec/leases/pools",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "leases",
+            "pools"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "leases"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"leases\",\"pools\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:leases:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "leases",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/leases/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "leases",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "leases"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LeasesController.php",
+            "tableTitleRaw": "Resources (LeasesController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"leases\",\"search\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (LegacySubsystemController.php)",
+      "controllerFile": "LegacySubsystemController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:legacy_subsystem:apply_config:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "legacy_subsystem",
+          "command": "apply_config",
+          "pathTemplate": "/api/ipsec/legacy_subsystem/apply_config",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "legacy_subsystem",
+            "apply_config"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "legacy_subsystem"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LegacySubsystemController.php",
+            "tableTitleRaw": "Resources (LegacySubsystemController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"legacy_subsystem\",\"apply_config\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:legacy_subsystem:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "legacy_subsystem",
+          "command": "status",
+          "pathTemplate": "/api/ipsec/legacy_subsystem/status",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "legacy_subsystem",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "legacy_subsystem"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "LegacySubsystemController.php",
+            "tableTitleRaw": "Resources (LegacySubsystemController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"legacy_subsystem\",\"status\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (ManualSpdController.php)",
+      "controllerFile": "ManualSpdController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Swanctl.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/Swanctl.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "add",
+          "pathTemplate": "/api/ipsec/manual_spd/add",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "add"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"manual_spd\",\"add\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "del",
+          "pathTemplate": "/api/ipsec/manual_spd/del/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"manual_spd\",\"del\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/manual_spd/get/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"manual_spd\",\"get\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:search:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/manual_spd/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"manual_spd\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/manual_spd/set/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"manual_spd\",\"set\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:manual_spd:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "manual_spd",
+          "command": "toggle",
+          "pathTemplate": "/api/ipsec/manual_spd/toggle/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "manual_spd",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "manual_spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "ManualSpdController.php",
+            "tableTitleRaw": "Resources (ManualSpdController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"manual_spd\",\"toggle\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (PoolsController.php)",
+      "controllerFile": "PoolsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Swanctl.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/Swanctl.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:pools:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "add",
+          "pathTemplate": "/api/ipsec/pools/add",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "add"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pools\",\"add\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pools:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "del",
+          "pathTemplate": "/api/ipsec/pools/del/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pools\",\"del\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pools:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/pools/get/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"pools\",\"get\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pools:search:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/pools/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"pools\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pools:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/pools/set/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pools\",\"set\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pools:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pools",
+          "command": "toggle",
+          "pathTemplate": "/api/ipsec/pools/toggle/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pools",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pools"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PoolsController.php",
+            "tableTitleRaw": "Resources (PoolsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pools\",\"toggle\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (PreSharedKeysController.php)",
+      "controllerFile": "PreSharedKeysController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `IPsec.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/IPsec.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:add_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "add_item",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/add_item",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "add_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pre_shared_keys\",\"add_item\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:del_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "del_item",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/del_item/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "del_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pre_shared_keys\",\"del_item\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/get",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"pre_shared_keys\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:get_item:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "get_item",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/get_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "get_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"pre_shared_keys\",\"get_item\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:search_item:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "search_item",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/search_item",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "search_item"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"pre_shared_keys\",\"search_item\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/set",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pre_shared_keys\",\"set\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:pre_shared_keys:set_item:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "pre_shared_keys",
+          "command": "set_item",
+          "pathTemplate": "/api/ipsec/pre_shared_keys/set_item/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "pre_shared_keys",
+            "set_item"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "pre_shared_keys"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "PreSharedKeysController.php",
+            "tableTitleRaw": "Resources (PreSharedKeysController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"pre_shared_keys\",\"set_item\",\"$uuid=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SadController.php)",
+      "controllerFile": "SadController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:sad:delete:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "sad",
+          "command": "delete",
+          "pathTemplate": "/api/ipsec/sad/delete/{id}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sad",
+            "delete"
+          ],
+          "pathParams": [
+            {
+              "name": "id",
+              "location": "path",
+              "required": true,
+              "rawToken": "$id",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sad"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SadController.php",
+            "tableTitleRaw": "Resources (SadController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"sad\",\"delete\",\"$id\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:sad:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "sad",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/sad/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sad",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sad"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SadController.php",
+            "tableTitleRaw": "Resources (SadController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"sad\",\"search\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Service",
+      "callable": true,
+      "titleRaw": "Service (ServiceController.php)",
+      "controllerFile": "ServiceController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:service:reconfigure:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "service",
+          "command": "reconfigure",
+          "pathTemplate": "/api/ipsec/service/reconfigure",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "service",
+            "reconfigure"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"service\",\"reconfigure\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:service:restart:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "service",
+          "command": "restart",
+          "pathTemplate": "/api/ipsec/service/restart",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "service",
+            "restart"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"service\",\"restart\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:service:start:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "service",
+          "command": "start",
+          "pathTemplate": "/api/ipsec/service/start",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "service",
+            "start"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"service\",\"start\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:service:status:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "service",
+          "command": "status",
+          "pathTemplate": "/api/ipsec/service/status",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "service",
+            "status"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"service\",\"status\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:service:stop:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "service",
+          "command": "stop",
+          "pathTemplate": "/api/ipsec/service/stop",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "service",
+            "stop"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "service"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Service",
+            "controllerFile": "ServiceController.php",
+            "tableTitleRaw": "Service (ServiceController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"service\",\"stop\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SessionsController.php)",
+      "controllerFile": "SessionsController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:sessions:connect:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "sessions",
+          "command": "connect",
+          "pathTemplate": "/api/ipsec/sessions/connect/{id}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sessions",
+            "connect"
+          ],
+          "pathParams": [
+            {
+              "name": "id",
+              "location": "path",
+              "required": true,
+              "rawToken": "$id",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sessions"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionsController.php",
+            "tableTitleRaw": "Resources (SessionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"sessions\",\"connect\",\"$id\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:sessions:disconnect:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "sessions",
+          "command": "disconnect",
+          "pathTemplate": "/api/ipsec/sessions/disconnect/{id}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sessions",
+            "disconnect"
+          ],
+          "pathParams": [
+            {
+              "name": "id",
+              "location": "path",
+              "required": true,
+              "rawToken": "$id",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sessions"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionsController.php",
+            "tableTitleRaw": "Resources (SessionsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"sessions\",\"disconnect\",\"$id\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:sessions:search_phase1:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "sessions",
+          "command": "search_phase1",
+          "pathTemplate": "/api/ipsec/sessions/search_phase1",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sessions",
+            "search_phase1"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sessions"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionsController.php",
+            "tableTitleRaw": "Resources (SessionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"sessions\",\"search_phase1\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:sessions:search_phase2:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "sessions",
+          "command": "search_phase2",
+          "pathTemplate": "/api/ipsec/sessions/search_phase2",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "sessions",
+            "search_phase2"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "sessions"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SessionsController.php",
+            "tableTitleRaw": "Resources (SessionsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"sessions\",\"search_phase2\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SettingsController.php)",
+      "controllerFile": "SettingsController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `IPsec.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/IPsec.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:settings:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "settings",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/settings/get",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "settings",
+            "get"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"settings\",\"get\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:settings:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "settings",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/settings/set",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "settings",
+            "set"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "settings"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SettingsController.php",
+            "tableTitleRaw": "Resources (SettingsController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"settings\",\"set\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (SpdController.php)",
+      "controllerFile": "SpdController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:spd:delete:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "spd",
+          "command": "delete",
+          "pathTemplate": "/api/ipsec/spd/delete/{id}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "spd",
+            "delete"
+          ],
+          "pathParams": [
+            {
+              "name": "id",
+              "location": "path",
+              "required": true,
+              "rawToken": "$id",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SpdController.php",
+            "tableTitleRaw": "Resources (SpdController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"spd\",\"delete\",\"$id\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:spd:search:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "spd",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/spd/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "spd",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "spd"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "SpdController.php",
+            "tableTitleRaw": "Resources (SpdController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"spd\",\"search\",\"\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (TunnelController.php)",
+      "controllerFile": "TunnelController.php",
+      "metadata": [],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:del_phase1:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "del_phase1",
+          "pathTemplate": "/api/ipsec/tunnel/del_phase1/{ikeid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "del_phase1"
+          ],
+          "pathParams": [
+            {
+              "name": "ikeid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$ikeid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"tunnel\",\"del_phase1\",\"$ikeid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:del_phase2:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "del_phase2",
+          "pathTemplate": "/api/ipsec/tunnel/del_phase2/{seqid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "del_phase2"
+          ],
+          "pathParams": [
+            {
+              "name": "seqid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$seqid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"tunnel\",\"del_phase2\",\"$seqid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:search_phase1:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "search_phase1",
+          "pathTemplate": "/api/ipsec/tunnel/search_phase1",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "search_phase1"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"tunnel\",\"search_phase1\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:search_phase2:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "search_phase2",
+          "pathTemplate": "/api/ipsec/tunnel/search_phase2",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "search_phase2"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"tunnel\",\"search_phase2\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "toggle",
+          "pathTemplate": "/api/ipsec/tunnel/toggle/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"tunnel\",\"toggle\",\"$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:toggle_phase1:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "toggle_phase1",
+          "pathTemplate": "/api/ipsec/tunnel/toggle_phase1/{ikeid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "toggle_phase1"
+          ],
+          "pathParams": [
+            {
+              "name": "ikeid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$ikeid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"tunnel\",\"toggle_phase1\",\"$ikeid,$enabled=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:tunnel:toggle_phase2:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "tunnel",
+          "command": "toggle_phase2",
+          "pathTemplate": "/api/ipsec/tunnel/toggle_phase2/{seqid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "tunnel",
+            "toggle_phase2"
+          ],
+          "pathParams": [
+            {
+              "name": "seqid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$seqid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "tunnel"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "TunnelController.php",
+            "tableTitleRaw": "Resources (TunnelController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"tunnel\",\"toggle_phase2\",\"$seqid,$enabled=null\""
+          }
+        }
+      ]
+    },
+    {
+      "kind": "Resources",
+      "callable": true,
+      "titleRaw": "Resources (VtiController.php)",
+      "controllerFile": "VtiController.php",
+      "metadata": [
+        {
+          "type": "uses",
+          "raw": "*model* `Swanctl.xml <https://github.com/opnsense/core/blob/master/src/opnsense/mvc/app/models/OPNsense/IPsec/Swanctl.xml>`__"
+        }
+      ],
+      "endpoints": [
+        {
+          "id": "core/ipsec.rst:ipsec:vti:add:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "add",
+          "pathTemplate": "/api/ipsec/vti/add",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "add"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"vti\",\"add\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:vti:del:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "del",
+          "pathTemplate": "/api/ipsec/vti/del/{uuid}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "del"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"vti\",\"del\",\"$uuid\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:vti:get:GET",
+          "callable": true,
+          "methods": [
+            "GET"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "get",
+          "pathTemplate": "/api/ipsec/vti/get/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "get"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": false,
+            "confidence": "high",
+            "rawDescription": "No request body expected from csv-table evidence.",
+            "required": false
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``GET``\",\"ipsec\",\"vti\",\"get\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:vti:search:GET|POST",
+          "callable": true,
+          "methods": [
+            "GET",
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "search",
+          "pathTemplate": "/api/ipsec/vti/search",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "search"
+          ],
+          "pathParams": [],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``GET,POST``\",\"ipsec\",\"vti\",\"search\",\"\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:vti:set:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "set",
+          "pathTemplate": "/api/ipsec/vti/set/{uuid?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "set"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": false,
+              "rawToken": "$uuid=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"vti\",\"set\",\"$uuid=null\""
+          }
+        },
+        {
+          "id": "core/ipsec.rst:ipsec:vti:toggle:POST",
+          "callable": true,
+          "methods": [
+            "POST"
+          ],
+          "module": "ipsec",
+          "controller": "vti",
+          "command": "toggle",
+          "pathTemplate": "/api/ipsec/vti/toggle/{uuid}/{enabled?}",
+          "pathSegments": [
+            "api",
+            "ipsec",
+            "vti",
+            "toggle"
+          ],
+          "pathParams": [
+            {
+              "name": "uuid",
+              "location": "path",
+              "required": true,
+              "rawToken": "$uuid",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            },
+            {
+              "name": "enabled",
+              "location": "path",
+              "required": false,
+              "rawToken": "$enabled=null",
+              "defaultValue": "null",
+              "source": "rst-parameters-column",
+              "confidence": "high"
+            }
+          ],
+          "queryParams": [],
+          "requestBody": {
+            "present": true,
+            "confidence": "low",
+            "rawDescription": "Body not explicitly documented in csv-table; likely present for non-GET endpoint."
+          },
+          "response": {
+            "present": false,
+            "confidence": "low",
+            "rawDescription": "No explicit response schema or example extracted from csv-table."
+          },
+          "tags": [
+            "core",
+            "Ipsec",
+            "ipsec",
+            "vti"
+          ],
+          "source": {
+            "category": "core",
+            "sourceFile": "ipsec.rst",
+            "sourcePath": "/mnt/nocthyris/home/adamliang/.local/share/fish/plugins/docker-aliases/assets/api/core/ipsec.rst",
+            "extractedAt": "2026-04-17T19:36:24.372Z"
+          },
+          "provenance": {
+            "tableKind": "Resources",
+            "controllerFile": "VtiController.php",
+            "tableTitleRaw": "Resources (VtiController.php)",
+            "rowRaw": "\"``POST``\",\"ipsec\",\"vti\",\"toggle\",\"$uuid,$enabled=null\""
+          }
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
